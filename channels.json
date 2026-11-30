@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T10:25:21.612969+00:00",
+  "generated_at": "2026-11-30T10:23:01.566470+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -2867,15 +2867,6 @@
       "number": "1070"
     },
     {
-      "id": "AlientoVision.us@SD",
-      "name": "Aliento Vision (720p) [Not 24/7]",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://627bb251f23c7.streamlock.net:444/Alientoenvivo/Alientoenvivo/playlist.m3u8",
-      "number": "1072"
-    },
-    {
       "id": "AlkarmaTVAustralia.us@SD",
       "name": "Alkarma TV Australia (1080p)",
       "group": "Religious",
@@ -3756,15 +3747,6 @@
       "referrer": "",
       "url": "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8",
       "number": "1181"
-    },
-    {
-      "id": "BXInform.us@SD",
-      "name": "BX Inform (1080p)",
-      "group": "General;News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8",
-      "number": "1182"
     },
     {
       "id": "BXInspire.us@SD",
@@ -6852,51 +6834,6 @@
       "referrer": "",
       "url": "https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8",
       "number": "1618"
-    },
-    {
-      "id": "MidpenMediaCenterChannel26.us@SD",
-      "name": "Midpen Media Center Channel 26 (720p)",
-      "group": "Undefined",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://5c2974786200d.streamlock.net/live-chan26/ngrp:ch26_all/playlist.m3u8",
-      "number": "1619"
-    },
-    {
-      "id": "MidpenMediaCenterChannel28.us@SD",
-      "name": "Midpen Media Center Channel 28 (720p)",
-      "group": "Education",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8",
-      "number": "1620"
-    },
-    {
-      "id": "MidpenMediaCenterChannel29.us@SD",
-      "name": "Midpen Media Center Channel 29 (720p)",
-      "group": "Legislative",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://5c2974786200d.streamlock.net/live-chan29/ngrp:ch29_all/playlist.m3u8",
-      "number": "1621"
-    },
-    {
-      "id": "MidpenMediaCenterChannel30.us@SD",
-      "name": "Midpen Media Center Channel 30 (720p)",
-      "group": "Culture",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://5c2974786200d.streamlock.net/live-chan30/ngrp:ch30_all/playlist.m3u8",
-      "number": "1622"
-    },
-    {
-      "id": "MidpenMediaCenterChannel75.us@SD",
-      "name": "Midpen Media Center Channel 75 (720p)",
-      "group": "Culture",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://5c2974786200d.streamlock.net/live-chan75/ngrp:ch75_all/playlist.m3u8",
-      "number": "1623"
     },
     {
       "id": "MidsomerMurders.us@SD",
@@ -10990,7 +10927,7 @@
       "group": "Music",
       "user_agent": "",
       "referrer": "",
-      "url": "https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8",
+      "url": "https://www.woxtv.net/senal/woxtv.m3u8",
       "number": "2212"
     },
     {
