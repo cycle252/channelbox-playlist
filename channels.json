@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T10:23:01.566470+00:00",
+  "generated_at": "2026-12-01T10:24:39.883780+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -1158,7 +1158,7 @@
     },
     {
       "id": "CrimePlusInvestigation.us@SD",
-      "name": "Crime + Investigation (720p)",
+      "name": "Crime + Investigation (United States) (720p)",
       "group": "Entertainment",
       "user_agent": "",
       "referrer": "",
@@ -5504,15 +5504,6 @@
       "number": "1421"
     },
     {
-      "id": "Galavision.us@West",
-      "name": "Galavision West (720p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "http://200.115.120.1:8000/play/ca128/index.m3u8",
-      "number": "1422"
-    },
-    {
       "id": "Galavision.us@WestHD",
       "name": "Galavision West HD (1080p) [Geo-blocked]",
       "group": "General",
@@ -9669,15 +9660,6 @@
       "referrer": "",
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8",
       "number": "2021"
-    },
-    {
-      "id": "TSTV.us@SD",
-      "name": "TSTV (720p)",
-      "group": "Undefined",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflector.watchtstv.com/hls/livestream.m3u8",
-      "number": "2022"
     },
     {
       "id": "TUDN.us@SD",
