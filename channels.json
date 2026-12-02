@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:24:39.883780+00:00",
+  "generated_at": "2026-12-02T10:29:14.068585+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -336,6 +336,15 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8",
       "number": "37"
+    },
+    {
+      "id": "Cinevault80s.us@SD",
+      "name": "Cinevault 80s (540p) [Geo-blocked]",
+      "group": "Movies",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8",
+      "number": "38"
     },
     {
       "id": "ClassicCinema.us@SD",
@@ -786,6 +795,15 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8",
       "number": "113"
+    },
+    {
+      "id": "ComedyDynamics.us@SD",
+      "name": "Comedy Dynamics (1080p)",
+      "group": "Comedy",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8",
+      "number": "114"
     },
     {
       "id": "DryBarComedyPlus.us@SD",
@@ -1643,6 +1661,15 @@
       "number": "248"
     },
     {
+      "id": "TMZ.us@SD",
+      "name": "TMZ (1080p) [Geo-blocked]",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8",
+      "number": "249"
+    },
+    {
       "id": "ToughJobs.us@SD",
       "name": "Tough Jobs",
       "group": "Entertainment",
@@ -1787,6 +1814,87 @@
       "number": "277"
     },
     {
+      "id": "ABCNewsLive1.us@SD",
+      "name": "ABC News Live 1 (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8",
+      "number": "279"
+    },
+    {
+      "id": "ABCNewsLive3.us@SD",
+      "name": "ABC News Live 3 (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8",
+      "number": "281"
+    },
+    {
+      "id": "ABCNewsLive4.us@SD",
+      "name": "ABC News Live 4 (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8",
+      "number": "282"
+    },
+    {
+      "id": "ABCNewsLive5.us@SD",
+      "name": "ABC News Live 5 (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8",
+      "number": "283"
+    },
+    {
+      "id": "ABCNewsLive6.us@SD",
+      "name": "ABC News Live 6 (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8",
+      "number": "284"
+    },
+    {
+      "id": "ABCNewsLive7.us@SD",
+      "name": "ABC News Live 7 (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8",
+      "number": "285"
+    },
+    {
+      "id": "ABCNewsLive8.us@SD",
+      "name": "ABC News Live 8 (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8",
+      "number": "286"
+    },
+    {
+      "id": "ABCNewsLive9.us@SD",
+      "name": "ABC News Live 9 (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8",
+      "number": "287"
+    },
+    {
+      "id": "ABCNewsLive10.us@SD",
+      "name": "ABC News Live 10 (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8",
+      "number": "288"
+    },
+    {
       "id": "ABC.us@WWAY",
       "name": "ABC WWAY (720p)",
       "group": "General",
@@ -1902,6 +2010,15 @@
       "referrer": "",
       "url": "https://estrella-news-oando.amagi.tv/playlist.m3u8",
       "number": "313"
+    },
+    {
+      "id": "FoxNewsChannel.us@SD",
+      "name": "Fox News Channel (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://tvsen6.aynaott.com/foxnews/index.m3u8",
+      "number": "314"
     },
     {
       "id": "FoxNewsRadio.us@SD",
@@ -2066,6 +2183,15 @@
       "number": "340"
     },
     {
+      "id": "News12NewYork.us@SD",
+      "name": "News12 New York (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTmV3czEyTmV3WW9ya19ITFM/playlist.m3u8",
+      "number": "341"
+    },
+    {
       "id": "News12Westchester.us@SD",
       "name": "News12 Westchester (1080p) [Geo-blocked]",
       "group": "News",
@@ -2145,6 +2271,15 @@
       "referrer": "",
       "url": "https://amg00732-salemmediagroup-snc-ono-ekp8j.amagi.tv/playlist/amg00732-salemmediagroup-snc-ono/playlist.m3u8",
       "number": "355"
+    },
+    {
+      "id": "SCCurrents.us@SD",
+      "name": "SC Currents (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-communitytv.cablecast.tv/live-5/live/stream-3/live.m3u8",
+      "number": "356"
     },
     {
       "id": "ScrippsNews.us@SD",
@@ -2289,6 +2424,15 @@
       "referrer": "",
       "url": "http://23.237.104.106:8080/USA_OAN/index.m3u8",
       "number": "402"
+    },
+    {
+      "id": "KevinHartsLOLNetwork.us@SD",
+      "name": "Kevin Hart's LOL! Network (1080p) [Geo-blocked]",
+      "group": "Comedy",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8",
+      "number": "403"
     },
     {
       "id": "NOST.us@SD",
@@ -2723,6 +2867,15 @@
       "number": "1050"
     },
     {
+      "id": "Access19.us@SD",
+      "name": "Access 19 (1080p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8",
+      "number": "1051"
+    },
+    {
       "id": "AccessNashua.us@SD",
       "name": "Access Nashua (720p)",
       "group": "General",
@@ -2730,6 +2883,15 @@
       "referrer": "",
       "url": "https://livestream.telvue.com/nashuanh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
       "number": "1053"
+    },
+    {
+      "id": "AccessTuolumne.us@SD",
+      "name": "Access Tuolumne (720p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8",
+      "number": "1055"
     },
     {
       "id": "AccessVisionChannel16.us@SD",
@@ -3245,6 +3407,15 @@
       "number": "1118"
     },
     {
+      "id": "AXSTV.us@SD",
+      "name": "AXS TV (576p)",
+      "group": "Music",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8",
+      "number": "1119"
+    },
+    {
       "id": "BabySharkTV.us@SD",
       "name": "Baby Shark TV (1080p)",
       "group": "Kids",
@@ -3324,6 +3495,15 @@
       "referrer": "",
       "url": "https://livestream.telvue.com/billerica1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
       "number": "1131"
+    },
+    {
+      "id": "Baywatch.us@US",
+      "name": "Baywatch",
+      "group": "Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8",
+      "number": "1132"
     },
     {
       "id": "BBCEarth.uk@US",
@@ -3740,13 +3920,22 @@
       "number": "1179"
     },
     {
-      "id": "BXCulture.us@SD",
-      "name": "BX Culture (720p)",
+      "id": "BXArts.us@SD",
+      "name": "BX Arts (720p)",
       "group": "Culture",
       "user_agent": "",
       "referrer": "",
-      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8",
-      "number": "1181"
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8",
+      "number": "1180"
+    },
+    {
+      "id": "BXInform.us@SD",
+      "name": "BX Inform (1080p)",
+      "group": "General;News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8",
+      "number": "1182"
     },
     {
       "id": "BXInspire.us@SD",
@@ -4145,6 +4334,15 @@
       "number": "1231"
     },
     {
+      "id": "CinemaxClassics.us@East",
+      "name": "Cinemax Classics (1080p)",
+      "group": "Movies",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.106:8080/USA_5STARMAX/index.m3u8",
+      "number": "1232"
+    },
+    {
       "id": "CinePride.us@SD",
       "name": "CinePride (720p)",
       "group": "Lifestyle",
@@ -4487,6 +4685,15 @@
       "number": "1278"
     },
     {
+      "id": "Cops.us@SD",
+      "name": "Cops",
+      "group": "Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8",
+      "number": "1279"
+    },
+    {
       "id": "CornerstoneTV.us@SD",
       "name": "Cornerstone TV (720p)",
       "group": "Religious",
@@ -4791,6 +4998,15 @@
       "referrer": "",
       "url": "https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungau/playlist.m3u8",
       "number": "1318"
+    },
+    {
+      "id": "Degrassi.us@US",
+      "name": "Degrassi",
+      "group": "Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8",
+      "number": "1320"
     },
     {
       "id": "Denver8TV.us@SD",
@@ -5432,6 +5648,15 @@
       "number": "1411"
     },
     {
+      "id": "FoxBusinessNetwork.us@SD",
+      "name": "Fox Business Network (576p)",
+      "group": "Business",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://tvsen6.aynaott.com/foxbusiness/index.m3u8",
+      "number": "1412"
+    },
+    {
       "id": "FoxDeportes.us@SD",
       "name": "Fox Deportes (720p)",
       "group": "Sports",
@@ -5567,6 +5792,15 @@
       "number": "1431"
     },
     {
+      "id": "GiggleMug.us@SD",
+      "name": "Giggle Mug (576p)",
+      "group": "Kids",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8",
+      "number": "1432"
+    },
+    {
       "id": "Glendale11AZ.us@SD",
       "name": "Glendale 11 AZ (360p)",
       "group": "Legislative",
@@ -5612,6 +5846,15 @@
       "number": "1443"
     },
     {
+      "id": "GordonRamsaysHellsKitchen.us@SD",
+      "name": "Gordon Ramsay's Hell's Kitchen",
+      "group": "Cooking",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-62ea45010d0611000839868c.m3u8",
+      "number": "1444"
+    },
+    {
       "id": "GospelTruthTV.us@SD",
       "name": "Gospel Truth TV (1080p)",
       "group": "Religious",
@@ -5619,15 +5862,6 @@
       "referrer": "",
       "url": "https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/manifest.m3u8",
       "number": "1445"
-    },
-    {
-      "id": "GoTraveler.us@SD",
-      "name": "GoTraveler (1080p) [Geo-blocked]",
-      "group": "Travel",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://amg09501-questar-amg09501c1-vizio-us-2907.playouts.now.amagi.tv/playlist/amg09501-quester-gotraveler-vizious/playlist.m3u8",
-      "number": "1446"
     },
     {
       "id": "GovernmentTV16.us@SD",
@@ -5711,15 +5945,6 @@
       "number": "1456"
     },
     {
-      "id": "HarvestUSA.in@SD",
-      "name": "Harvest USA (576p)",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
-      "number": "1458"
-    },
-    {
       "id": "HasbroLegends.us@SD",
       "name": "Hasbro Legends (1080p) [Geo-blocked]",
       "group": "Animation;Kids",
@@ -5745,6 +5970,15 @@
       "referrer": "",
       "url": "https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8",
       "number": "1464"
+    },
+    {
+      "id": "HCTVEducationalAccessChannel.us@SD",
+      "name": "HCTV Educational Access Channel",
+      "group": "Education",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8",
+      "number": "1465"
     },
     {
       "id": "HCTVPublicAccessChannel.us@SD",
@@ -5826,6 +6060,15 @@
       "referrer": "",
       "url": "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8",
       "number": "1476"
+    },
+    {
+      "id": "HmongTVNetwork.us@SD",
+      "name": "Hmong TV Network (720p)",
+      "group": "Culture",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://livefta.malimarcdn.com/ftaedge00/cvabroadcasting.stream/playlist.m3u8",
+      "number": "1477"
     },
     {
       "id": "HollyWire.us@SD",
@@ -6053,6 +6296,15 @@
       "number": "1504"
     },
     {
+      "id": "IronChef.us@US",
+      "name": "Iron Chef",
+      "group": "Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8",
+      "number": "1505"
+    },
+    {
       "id": "ItIsWrittenTV.us@SD",
       "name": "It Is Written TV (1080p)",
       "group": "Religious",
@@ -6123,6 +6375,15 @@
       "referrer": "",
       "url": "https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8",
       "number": "1513"
+    },
+    {
+      "id": "JohnnyCarsonTV.us@SD",
+      "name": "Johnny Carson TV (720p)",
+      "group": "Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv/playlist/vizioAAAA-johnnycarson-vizio/playlist.m3u8",
+      "number": "1514"
     },
     {
       "id": "Journy.us@SD",
@@ -6827,6 +7088,51 @@
       "number": "1618"
     },
     {
+      "id": "MidpenMediaCenterChannel26.us@SD",
+      "name": "Midpen Media Center Channel 26 (720p)",
+      "group": "Undefined",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://5c2974786200d.streamlock.net/live-chan26/ngrp:ch26_all/playlist.m3u8",
+      "number": "1619"
+    },
+    {
+      "id": "MidpenMediaCenterChannel28.us@SD",
+      "name": "Midpen Media Center Channel 28 (720p)",
+      "group": "Education",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8",
+      "number": "1620"
+    },
+    {
+      "id": "MidpenMediaCenterChannel29.us@SD",
+      "name": "Midpen Media Center Channel 29 (720p)",
+      "group": "Legislative",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://5c2974786200d.streamlock.net/live-chan29/ngrp:ch29_all/playlist.m3u8",
+      "number": "1621"
+    },
+    {
+      "id": "MidpenMediaCenterChannel30.us@SD",
+      "name": "Midpen Media Center Channel 30 (720p)",
+      "group": "Culture",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://5c2974786200d.streamlock.net/live-chan30/ngrp:ch30_all/playlist.m3u8",
+      "number": "1622"
+    },
+    {
+      "id": "MidpenMediaCenterChannel75.us@SD",
+      "name": "Midpen Media Center Channel 75 (720p)",
+      "group": "Culture",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://5c2974786200d.streamlock.net/live-chan75/ngrp:ch75_all/playlist.m3u8",
+      "number": "1623"
+    },
+    {
       "id": "MidsomerMurders.us@SD",
       "name": "Midsomer Murders (1080p)",
       "group": "Series",
@@ -6861,6 +7167,15 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-5f77977bd924d80007eee60c.m3u8",
       "number": "1627"
+    },
+    {
+      "id": "MissionTV.us@SD",
+      "name": "Mission TV (1080p) [Not 24/7]",
+      "group": "Religious",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8",
+      "number": "1628"
     },
     {
       "id": "Misteriossinresolver.us@SD",
@@ -7241,6 +7556,15 @@
       "number": "1689"
     },
     {
+      "id": "NBC.us@WTVJ",
+      "name": "NBC WTVJ (1080p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://nbculocallive.akamaized.net/hls/live/2037498/miami/stream1/master.m3u8",
+      "number": "1691"
+    },
+    {
       "id": "NBC.us@WVIT",
       "name": "NBC WVIT (1080p)",
       "group": "General",
@@ -7295,6 +7619,15 @@
       "number": "1702"
     },
     {
+      "id": "NFLNetwork.us@SD",
+      "name": "NFL Network (576p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://tvsen6.aynaott.com/nfl/index.m3u8",
+      "number": "1703"
+    },
+    {
       "id": "NHLNetwork.us@SD",
       "name": "NHL Network (1080p)",
       "group": "Sports",
@@ -7347,15 +7680,6 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8",
       "number": "1710"
-    },
-    {
-      "id": "NickelodeonPlutoTV.us@SD",
-      "name": "Nickelodeon Pluto TV (720p)",
-      "group": "Animation;Kids",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8",
-      "number": "1711"
     },
     {
       "id": "Nicktoons.us@East",
@@ -8240,6 +8564,15 @@
       "number": "1826"
     },
     {
+      "id": "RCTV3.us@SD",
+      "name": "RCTV3 (480p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://vod.cityofrc.us/live-6/live/stream-1/live.m3u8",
+      "number": "1827"
+    },
+    {
       "id": "RCTV.us@SD",
       "name": "RCTV (United States) (720p)",
       "group": "Undefined",
@@ -8292,6 +8625,15 @@
       "referrer": "",
       "url": "https://2-fss-2.streamhoster.com/pl_120/200226-1449024-1/playlist.m3u8",
       "number": "1833"
+    },
+    {
+      "id": "Reelz.us@SD",
+      "name": "Reelz (720p)",
+      "group": "Documentary",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8",
+      "number": "1834"
     },
     {
       "id": "RetroTV.us@East",
@@ -8591,6 +8933,15 @@
       "number": "1879"
     },
     {
+      "id": "ShalomAmerica.us@SD",
+      "name": "Shalom America (720p) [Not 24/7]",
+      "group": "Religious",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://livestreamcdn.net:444/ShalomTV/ShalomTV/playlist.m3u8",
+      "number": "1881"
+    },
+    {
       "id": "ShoutFactoryTV.us@SD",
       "name": "Shout! Factory TV (1080p)",
       "group": "General",
@@ -8652,6 +9003,15 @@
       "referrer": "",
       "url": "https://livestream.telvue.com/santamariactv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
       "number": "1890"
+    },
+    {
+      "id": "SMCTVChannel24.us@SD",
+      "name": "SMCTV Channel 24 (720p)",
+      "group": "Education",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+      "number": "1891"
     },
     {
       "id": "SMCTVChannel25.us@SD",
@@ -9120,6 +9480,15 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-5cf96cc422df39f1a338d165.m3u8",
       "number": "1953"
+    },
+    {
+      "id": "TemeculaTV.us@SD",
+      "name": "Temecula TV (1080p)",
+      "group": "Undefined",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8",
+      "number": "1955"
     },
     {
       "id": "Tempe11.us@SD",
@@ -10121,6 +10490,15 @@
       "number": "2088"
     },
     {
+      "id": "VevoCountry.us@SD",
+      "name": "Vevo Country",
+      "group": "Music",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8",
+      "number": "2093"
+    },
+    {
       "id": "VevoLatino.us@SD",
       "name": "Vevo Latino (1080p)",
       "group": "Music",
@@ -10128,6 +10506,15 @@
       "referrer": "",
       "url": "https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8",
       "number": "2095"
+    },
+    {
+      "id": "VevoPop.us@SD",
+      "name": "Vevo Pop (1080p)",
+      "group": "Music",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8",
+      "number": "2096"
     },
     {
       "id": "VevoTrueSchoolHipHop.us@SD",
@@ -10661,6 +11048,15 @@
       "number": "2170"
     },
     {
+      "id": "MSNOW.us@SD",
+      "name": "MS NOW (432p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://tvsen6.aynaott.com/msnbc/index.m3u8",
+      "number": "2171"
+    },
+    {
       "id": "WillametteFallsMediaCenter.us@SD",
       "name": "Willamette Falls Media Center (1080p)",
       "group": "General",
@@ -10680,7 +11076,7 @@
     },
     {
       "id": "ESPN2.us@HD",
-      "name": "ESPN 2 (United States) HD (720p)",
+      "name": "ESPN 2 HD (720p)",
       "group": "Sports",
       "user_agent": "",
       "referrer": "",
@@ -10850,6 +11246,15 @@
       "number": "2198"
     },
     {
+      "id": "beINSportsUSA.us@SD",
+      "name": "beIN Sports USA (576p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
+      "number": "2200"
+    },
+    {
       "id": "InTouchPlus.us@HD",
       "name": "InTouch+ (1080p) [Geo-blocked]",
       "group": "Religious",
@@ -10875,6 +11280,15 @@
       "referrer": "",
       "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
       "number": "2203"
+    },
+    {
+      "id": "GolfChannel.us@SD",
+      "name": "Golf Channel (United States) (576p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
+      "number": "2205"
     },
     {
       "id": "MarqueeSportsNetwork.us@SD",
@@ -10956,6 +11370,15 @@
       "referrer": "",
       "url": "https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8",
       "number": "2220"
+    },
+    {
+      "id": "ReelzFamousInfamous.us@HD",
+      "name": "Reelz Famous & Infamous (1080p)",
+      "group": "Documentary",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8",
+      "number": "2221"
     },
     {
       "id": "FuboSportsNetwork.us@HD",
@@ -11541,6 +11964,87 @@
       "referrer": "",
       "url": "https://live.gideo.video/americateve2/master.m3u8",
       "number": "2287"
+    },
+    {
+      "id": "ABC.us@KTRKTV",
+      "name": "ABC KTRK-TV (1080p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8",
+      "number": "2289"
+    },
+    {
+      "id": "Fox.us@WDRB",
+      "name": "Fox (United States) WDRB (1080p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8",
+      "number": "2290"
+    },
+    {
+      "id": "FINTECHTV.us@HD",
+      "name": "FINTECH.TV (1080p)",
+      "group": "Business",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://ftv247iovescdn1.fintech.tv/hls/main.m3u8",
+      "number": "2291"
+    },
+    {
+      "id": "RealLifeNetwork.us@HD",
+      "name": "Real Life Network (1080p)",
+      "group": "Religious",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1170-REALLIFENETWORK-FREECAST/mt/freecast/1170/hls/master/playlist.m3u8",
+      "number": "2292"
+    },
+    {
+      "id": "ACLCornholeTV.us@SD",
+      "name": "ACL Cornhole TV (1080p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8",
+      "number": "2293"
+    },
+    {
+      "id": "MaawjTV.af@SD",
+      "name": "Maawj TV (1080p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://maawjhls.wns.live/hls/stream.m3u8",
+      "number": "2294"
+    },
+    {
+      "id": "SportsFirstTV.us@SD",
+      "name": "Sports First TV (1080p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8",
+      "number": "2295"
+    },
+    {
+      "id": "ToonTime.us@SD",
+      "name": "Toon Time (576p)",
+      "group": "Animation",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8",
+      "number": "2297"
+    },
+    {
+      "id": "RAVEspanol.us@SD",
+      "name": "RAV Espanol (720p)",
+      "group": "Undefined",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8",
+      "number": "2298"
     }
   ]
 }
