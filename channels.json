@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T10:29:14.068585+00:00",
+  "generated_at": "2026-12-03T10:25:13.957997+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -2084,15 +2084,6 @@
       "number": "328"
     },
     {
-      "id": "News12PlusConnecticut.us@HD",
-      "name": "News12+ Connecticut (1080p) [Geo-blocked]",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8",
-      "number": "330"
-    },
-    {
       "id": "News12PlusHudsonValley.us@HD",
       "name": "News12+ Hudson Valley (1080p) [Geo-blocked]",
       "group": "News",
@@ -3947,15 +3938,6 @@
       "number": "1183"
     },
     {
-      "id": "BXOmni.us@SD",
-      "name": "BX Omni (720p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8",
-      "number": "1184"
-    },
-    {
       "id": "BYUTV.us@SD",
       "name": "BYU TV (1080p)",
       "group": "Undefined",
@@ -4964,15 +4946,6 @@
       "number": "1314"
     },
     {
-      "id": "DaystarTVEspanol.us@SD",
-      "name": "Daystar TV Espanol (1080p)",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "http://167.249.23.102:8000/play/a0ev/index.m3u8",
-      "number": "1315"
-    },
-    {
       "id": "DCCouncilHearingRoom120.us@SD",
       "name": "DC Council Hearing Room 120 (1080p)",
       "group": "Legislative",
@@ -5079,15 +5052,6 @@
       "referrer": "",
       "url": "https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8",
       "number": "1328"
-    },
-    {
-      "id": "DetroitChannel68.us@SD",
-      "name": "Detroit Channel 68 (720p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8",
-      "number": "1329"
     },
     {
       "id": "DiscoveryChannel.us@East",
