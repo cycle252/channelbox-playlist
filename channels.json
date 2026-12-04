@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T10:25:13.957997+00:00",
+  "generated_at": "2026-12-04T10:21:15.911009+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -1992,15 +1992,6 @@
       "referrer": "",
       "url": "https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8",
       "number": "311"
-    },
-    {
-      "id": "DidgahTV.us@SD",
-      "name": "Didgah TV (576p)",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://media.streambrothers.com:1936/8276/8276/playlist.m3u8",
-      "number": "312"
     },
     {
       "id": "EstrellaNews.us@SD",
@@ -9374,15 +9365,6 @@
       "number": "1941"
     },
     {
-      "id": "TCT.us@SD",
-      "name": "TCT (1080p)",
-      "group": "Undefined",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8",
-      "number": "1942"
-    },
-    {
       "id": "TED.us@SD",
       "name": "TED (1080p)",
       "group": "Undefined",
@@ -11271,15 +11253,6 @@
       "referrer": "",
       "url": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8",
       "number": "2207"
-    },
-    {
-      "id": "FMHKids.us@SD",
-      "name": "FMH Kids (720p)",
-      "group": "Kids",
-      "user_agent": "",
-      "referrer": "",
-      "url": "http://38.87.224.19:2220/play/a03u/index.m3u8",
-      "number": "2209"
     },
     {
       "id": "WOXTV.us@SD",
