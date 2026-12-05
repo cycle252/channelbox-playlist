@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T10:21:15.911009+00:00",
+  "generated_at": "2026-12-05T10:22:13.829733+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -2849,15 +2849,6 @@
       "number": "1050"
     },
     {
-      "id": "Access19.us@SD",
-      "name": "Access 19 (1080p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8",
-      "number": "1051"
-    },
-    {
       "id": "AccessNashua.us@SD",
       "name": "Access Nashua (720p)",
       "group": "General",
@@ -2865,15 +2856,6 @@
       "referrer": "",
       "url": "https://livestream.telvue.com/nashuanh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
       "number": "1053"
-    },
-    {
-      "id": "AccessTuolumne.us@SD",
-      "name": "Access Tuolumne (720p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8",
-      "number": "1055"
     },
     {
       "id": "AccessVisionChannel16.us@SD",
@@ -5036,21 +5018,12 @@
       "number": "1327"
     },
     {
-      "id": "DetroitChannel22.us@SD",
-      "name": "Detroit Channel 22 (720p)",
-      "group": "Education",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8",
-      "number": "1328"
-    },
-    {
       "id": "DiscoveryChannel.us@East",
-      "name": "Discovery Channel (United States) (1080p) [Geo-blocked]",
+      "name": "Discovery Channel (United States) (1080p)",
       "group": "Entertainment",
       "user_agent": "",
       "referrer": "",
-      "url": "http://212.5.144.156:8080/discovery/index.m3u8",
+      "url": "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8",
       "number": "1330"
     },
     {
@@ -5187,15 +5160,6 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8",
       "number": "1348"
-    },
-    {
-      "id": "EbonyTVbyLionsgate.us@SD",
-      "name": "Ebony TV by Lionsgate (1080p)",
-      "group": "Movies;Series",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8",
-      "number": "1349"
     },
     {
       "id": "EBSMusika.us@SD",
@@ -5853,15 +5817,6 @@
       "referrer": "",
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8",
       "number": "1450"
-    },
-    {
-      "id": "GunAzTV.us@SD",
-      "name": "GunAz TV",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tv.gunaz.tv/hls/live.m3u8",
-      "number": "1451"
     },
     {
       "id": "Gunsmoke.us@SD",
@@ -7124,15 +7079,6 @@
       "number": "1627"
     },
     {
-      "id": "MissionTV.us@SD",
-      "name": "Mission TV (1080p) [Not 24/7]",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8",
-      "number": "1628"
-    },
-    {
       "id": "Misteriossinresolver.us@SD",
       "name": "Misterios sin resolver",
       "group": "Series",
@@ -7619,15 +7565,6 @@
       "number": "1707"
     },
     {
-      "id": "NickJrPlutoTV.us@US",
-      "name": "Nick Jr. Pluto TV (720p)",
-      "group": "Kids",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8",
-      "number": "1708"
-    },
-    {
       "id": "Nickelodeonenespanol.us@SD",
       "name": "Nickelodeon en espanol",
       "group": "Kids",
@@ -7824,15 +7761,6 @@
       "referrer": "",
       "url": "https://outsidetv-firetv.amagi.tv/playlist.m3u8",
       "number": "1734"
-    },
-    {
-      "id": "Overtime.us@SD",
-      "name": "Overtime (1080p)",
-      "group": "Sports",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8",
-      "number": "1736"
     },
     {
       "id": "OWN.us@East",
@@ -9156,15 +9084,6 @@
       "referrer": "",
       "url": "https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8",
       "number": "1914"
-    },
-    {
-      "id": "StrykTV.us@HD",
-      "name": "Stryk TV (1080p)",
-      "group": "Music",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://fffffff110156200.tvustream.com:8298/ryfy.m3u8",
-      "number": "1915"
     },
     {
       "id": "SUMtvEnglish.us@SD",
@@ -10841,15 +10760,6 @@
       "number": "2147"
     },
     {
-      "id": "XITE90sThrowback.us@SD",
-      "name": "XITE 90's Throwback (1080p)",
-      "group": "Music",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://d284aawtm5vi48.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fjdfi2br1jtq7/XITE_90s_Throwback.m3u8",
-      "number": "2148"
-    },
-    {
       "id": "XITEClassicCountry.nl@SD",
       "name": "XITE Classic Country (720p)",
       "group": "Music",
@@ -10857,51 +10767,6 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-623b92a2ccefed0007b1db48.m3u8",
       "number": "2149"
-    },
-    {
-      "id": "XITEJustChill.nl@US",
-      "name": "XITE Just Chill (1080p)",
-      "group": "Music",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://dvnftgdlbnemm.cloudfront.net/XITE_Just_Chill.m3u8",
-      "number": "2150"
-    },
-    {
-      "id": "XITENuevoLatino.us@SD",
-      "name": "XITE Nuevo Latino (1080p)",
-      "group": "Music",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://d3bsgqzbpkrvbb.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w288eaw03izg1/XITE_Nuevo_Latino.m3u8",
-      "number": "2151"
-    },
-    {
-      "id": "XITEReggaeVibes.nl@HD",
-      "name": "XITE Reggae Vibes (1080p)",
-      "group": "Music",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://dw2m7yrngfg8c.cloudfront.net/XITE_Reggae_Vibes.m3u8",
-      "number": "2152"
-    },
-    {
-      "id": "XITERockxMetal.nl@US",
-      "name": "XITE Rock x Metal (1080p)",
-      "group": "Music",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://d198ro05q94rc4.cloudfront.net/XITE_Rock_On.m3u8",
-      "number": "2153"
-    },
-    {
-      "id": "XITESiempreLatino.us@SD",
-      "name": "XITE Siempre Latino (1080p)",
-      "group": "Music",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://d1xc25jm9e0l4b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xplkt8i7m24dc/XITE_Siempre_Latino.m3u8",
-      "number": "2154"
     },
     {
       "id": "YahooFinance.us@SD",
@@ -11316,15 +11181,6 @@
       "referrer": "",
       "url": "https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8",
       "number": "2221"
-    },
-    {
-      "id": "FuboSportsNetwork.us@HD",
-      "name": "Fubo Sports Network HD (1080p)",
-      "group": "Sports",
-      "user_agent": "",
-      "referrer": "",
-      "url": "http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test",
-      "number": "2222"
     },
     {
       "id": "3TV.us@KTVK",
