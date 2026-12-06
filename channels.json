@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T10:22:13.829733+00:00",
+  "generated_at": "2026-12-06T10:23:05.182257+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -3857,15 +3857,6 @@
       "number": "1176"
     },
     {
-      "id": "BritBoxMysteries.us@SD",
-      "name": "BritBox Mysteries (1080p)",
-      "group": "Documentary",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8",
-      "number": "1177"
-    },
-    {
       "id": "BusinessRockstars.us@SD",
       "name": "Business Rockstars (720p)",
       "group": "Business",
@@ -4586,15 +4577,6 @@
       "number": "1268"
     },
     {
-      "id": "ColdCaseFiles.us@SD",
-      "name": "Cold Case Files (1080p)",
-      "group": "Series",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8",
-      "number": "1269"
-    },
-    {
       "id": "ComercioTV.us@SD",
       "name": "Comercio TV (1080p)",
       "group": "General",
@@ -5088,15 +5070,6 @@
       "referrer": "",
       "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
       "number": "1339"
-    },
-    {
-      "id": "DogtheBountyHunter.us@US",
-      "name": "Dog the Bounty Hunter (1080p)",
-      "group": "Series",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8",
-      "number": "1341"
     },
     {
       "id": "DontTellTheBride.uk@SD",
