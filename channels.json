@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T10:25:44.125820+00:00",
+  "generated_at": "2026-12-09T10:25:31.424721+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -1238,15 +1238,6 @@
       "number": "172"
     },
     {
-      "id": "ElectricNow.us@SD",
-      "name": "Electric Now (720p)",
-      "group": "Entertainment",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://amg01705-amg01705c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8",
-      "number": "175"
-    },
-    {
       "id": "EstrellaTV.us@SD",
       "name": "Estrella TV (1080p)",
       "group": "Entertainment",
@@ -1823,6 +1814,15 @@
       "number": "279"
     },
     {
+      "id": "ABCNewsLive2.us@SD",
+      "name": "ABC News Live 2 (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8",
+      "number": "280"
+    },
+    {
       "id": "ABCNewsLive3.us@SD",
       "name": "ABC News Live 3 (1080p)",
       "group": "News",
@@ -1994,6 +1994,15 @@
       "number": "311"
     },
     {
+      "id": "DidgahTV.us@SD",
+      "name": "Didgah TV (576p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://media.streambrothers.com:1936/8276/8276/playlist.m3u8",
+      "number": "312"
+    },
+    {
       "id": "EstrellaNews.us@SD",
       "name": "Estrella News (1080p)",
       "group": "News",
@@ -2073,6 +2082,15 @@
       "referrer": "",
       "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001",
       "number": "328"
+    },
+    {
+      "id": "News12PlusConnecticut.us@HD",
+      "name": "News12+ Connecticut (1080p) [Geo-blocked]",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8",
+      "number": "330"
     },
     {
       "id": "News12PlusHudsonValley.us@HD",
@@ -2253,6 +2271,15 @@
       "referrer": "",
       "url": "https://amg00732-salemmediagroup-snc-ono-ekp8j.amagi.tv/playlist/amg00732-salemmediagroup-snc-ono/playlist.m3u8",
       "number": "355"
+    },
+    {
+      "id": "SCCurrents.us@SD",
+      "name": "SC Currents (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-communitytv.cablecast.tv/live-5/live/stream-3/live.m3u8",
+      "number": "356"
     },
     {
       "id": "ScrippsNews.us@SD",
@@ -3875,13 +3902,13 @@
       "number": "1180"
     },
     {
-      "id": "BXInform.us@SD",
-      "name": "BX Inform (1080p)",
-      "group": "General;News",
+      "id": "BXCulture.us@SD",
+      "name": "BX Culture (720p)",
+      "group": "Culture",
       "user_agent": "",
       "referrer": "",
-      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8",
-      "number": "1182"
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8",
+      "number": "1181"
     },
     {
       "id": "BXInspire.us@SD",
@@ -3893,6 +3920,15 @@
       "number": "1183"
     },
     {
+      "id": "BXOmni.us@SD",
+      "name": "BX Omni (720p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8",
+      "number": "1184"
+    },
+    {
       "id": "BYUTV.us@SD",
       "name": "BYU TV (1080p)",
       "group": "Undefined",
@@ -3900,15 +3936,6 @@
       "referrer": "",
       "url": "https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8",
       "number": "1185"
-    },
-    {
-      "id": "CafeTradeTV.ir@SD",
-      "name": "Cafe Trade TV",
-      "group": "Business",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://cafetradehls.wns.live/hls/stream.m3u8",
-      "number": "1186"
     },
     {
       "id": "CaliforniaMusicChannel.us@SD",
@@ -4991,6 +5018,15 @@
       "number": "1327"
     },
     {
+      "id": "DetroitChannel68.us@SD",
+      "name": "Detroit Channel 68 (720p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8",
+      "number": "1329"
+    },
+    {
       "id": "DiscoveryChannel.us@East",
       "name": "Discovery Channel (United States) (1080p)",
       "group": "Entertainment",
@@ -5268,6 +5304,15 @@
       "referrer": "",
       "url": "https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8",
       "number": "1373"
+    },
+    {
+      "id": "FCPublicMedia.us@SD",
+      "name": "FC Public Media (1080p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-fcpublicmedia.cablecast.tv/live-5/live/stream-1/live.m3u8",
+      "number": "1374"
     },
     {
       "id": "FCTV.us@SD",
@@ -5612,6 +5657,15 @@
       "number": "1421"
     },
     {
+      "id": "Galavision.us@West",
+      "name": "Galavision West (720p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://200.115.120.1:8000/play/ca128/index.m3u8",
+      "number": "1422"
+    },
+    {
       "id": "Galavision.us@WestHD",
       "name": "Galavision West HD (1080p) [Geo-blocked]",
       "group": "General",
@@ -5853,6 +5907,15 @@
       "referrer": "",
       "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8",
       "number": "1465"
+    },
+    {
+      "id": "HCTVGovernmentChannel.us@SD",
+      "name": "HCTV Government Channel",
+      "group": "Legislative",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8",
+      "number": "1466"
     },
     {
       "id": "HCTVPublicAccessChannel.us@SD",
@@ -6962,6 +7025,51 @@
       "number": "1618"
     },
     {
+      "id": "MidpenMediaCenterChannel26.us@SD",
+      "name": "Midpen Media Center Channel 26 (720p)",
+      "group": "Undefined",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://5c2974786200d.streamlock.net/live-chan26/ngrp:ch26_all/playlist.m3u8",
+      "number": "1619"
+    },
+    {
+      "id": "MidpenMediaCenterChannel28.us@SD",
+      "name": "Midpen Media Center Channel 28 (720p)",
+      "group": "Education",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8",
+      "number": "1620"
+    },
+    {
+      "id": "MidpenMediaCenterChannel29.us@SD",
+      "name": "Midpen Media Center Channel 29 (720p)",
+      "group": "Legislative",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://5c2974786200d.streamlock.net/live-chan29/ngrp:ch29_all/playlist.m3u8",
+      "number": "1621"
+    },
+    {
+      "id": "MidpenMediaCenterChannel30.us@SD",
+      "name": "Midpen Media Center Channel 30 (720p)",
+      "group": "Culture",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://5c2974786200d.streamlock.net/live-chan30/ngrp:ch30_all/playlist.m3u8",
+      "number": "1622"
+    },
+    {
+      "id": "MidpenMediaCenterChannel75.us@SD",
+      "name": "Midpen Media Center Channel 75 (720p)",
+      "group": "Culture",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://5c2974786200d.streamlock.net/live-chan75/ngrp:ch75_all/playlist.m3u8",
+      "number": "1623"
+    },
+    {
       "id": "MidsomerMurders.us@SD",
       "name": "Midsomer Murders (1080p)",
       "group": "Series",
@@ -7484,6 +7592,15 @@
       "number": "1707"
     },
     {
+      "id": "NickJrPlutoTV.us@US",
+      "name": "Nick Jr. Pluto TV (720p)",
+      "group": "Kids",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8",
+      "number": "1708"
+    },
+    {
       "id": "Nickelodeonenespanol.us@SD",
       "name": "Nickelodeon en espanol",
       "group": "Kids",
@@ -7491,6 +7608,15 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8",
       "number": "1710"
+    },
+    {
+      "id": "NickelodeonPlutoTV.us@SD",
+      "name": "Nickelodeon Pluto TV (720p)",
+      "group": "Animation;Kids",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8",
+      "number": "1711"
     },
     {
       "id": "Nicktoons.us@East",
@@ -8357,6 +8483,15 @@
       "number": "1824"
     },
     {
+      "id": "RallyTV.us@SD",
+      "name": "Rally TV (1080p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8",
+      "number": "1825"
+    },
+    {
       "id": "Rawhide.us@SD",
       "name": "Rawhide",
       "group": "Movies;Series",
@@ -8517,6 +8652,15 @@
       "referrer": "",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8",
       "number": "1845"
+    },
+    {
+      "id": "RTHTV1.us@SD",
+      "name": "RTH-TV1 (1080p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4203440/playlist.m3u8",
+      "number": "1849"
     },
     {
       "id": "RTNChicago.us@SD",
@@ -9851,6 +9995,15 @@
       "number": "2027"
     },
     {
+      "id": "TVPanou.ht@SD",
+      "name": "TV Panou (720p) [Not 24/7]",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://tvpanoucom.srfms.com:1935/tvpanoucom/livestream/playlist.m3u8",
+      "number": "2028"
+    },
+    {
       "id": "TVQuisqueya.us@SD",
       "name": "TV Quisqueya (720p)",
       "group": "General",
@@ -10472,6 +10625,15 @@
       "number": "2119"
     },
     {
+      "id": "WeedsNurseJackie.us@SD",
+      "name": "Weeds & Nurse Jackie (720p)",
+      "group": "Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-688a44cf5d73ec0a3f49718b.m3u8",
+      "number": "2120"
+    },
+    {
       "id": "WeHoTV.us@SD",
       "name": "WeHoTV (360p)",
       "group": "Undefined",
@@ -11066,6 +11228,15 @@
       "number": "2215"
     },
     {
+      "id": "ComedyCentral.us@East",
+      "name": "Comedy Central (United States) (1080p)",
+      "group": "Comedy",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8",
+      "number": "2216"
+    },
+    {
       "id": "StarAction.us@SD",
       "name": "Star Action (720p)",
       "group": "Movies",
@@ -11100,6 +11271,15 @@
       "referrer": "",
       "url": "https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8",
       "number": "2221"
+    },
+    {
+      "id": "FuboSportsNetwork.us@HD",
+      "name": "Fubo Sports Network HD (1080p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test",
+      "number": "2222"
     },
     {
       "id": "3TV.us@KTVK",
@@ -11757,6 +11937,222 @@
       "referrer": "",
       "url": "https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8",
       "number": "2298"
+    },
+    {
+      "id": "AdultSwim.us@East",
+      "name": "Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8",
+      "number": "2299"
+    },
+    {
+      "id": "AdultSwimAquaTeenHungerForce.us@SD",
+      "name": "Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]",
+      "group": "Animation",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8",
+      "number": "2300"
+    },
+    {
+      "id": "RaheNejatTV.us@SD",
+      "name": "Rahe Nejat TV (720p)",
+      "group": "Religious",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://hls.rahenejat.live/hls/stream.m3u8",
+      "number": "2301"
+    },
+    {
+      "id": "AdultSwimBlackJesus.us@SD",
+      "name": "Adult Swim Black Jesus (1080p) [Not 24/7;Geo-blocked]",
+      "group": "Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8",
+      "number": "2302"
+    },
+    {
+      "id": "AdultSwimChannel5.us@SD",
+      "name": "Adult Swim Channel 5 (1080p) [Geo-blocked]",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8",
+      "number": "2303"
+    },
+    {
+      "id": "AdultSwimDreamCorpLLC.us@SD",
+      "name": "Adult Swim Dream Corp LLC (1080p) [Geo-blocked]",
+      "group": "Comedy",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/DREAM-CORP-LLC/stream.m3u8",
+      "number": "2304"
+    },
+    {
+      "id": "AdultSwimInfomercials.us@SD",
+      "name": "Adult Swim Infomercials (1080p) [Geo-blocked]",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8",
+      "number": "2305"
+    },
+    {
+      "id": "AdultSwimLastStreamOnTheLeft.us@SD",
+      "name": "Adult Swim Last Stream On The Left (1080p) [Geo-blocked]",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8",
+      "number": "2306"
+    },
+    {
+      "id": "AdultSwimMetalocalypse.us@SD",
+      "name": "Adult Swim Metalocalypse (1080p) [Geo-blocked]",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8",
+      "number": "2307"
+    },
+    {
+      "id": "AdultSwimOffTheAir.us@SD",
+      "name": "Adult Swim Off The Air (1080p) [Geo-blocked]",
+      "group": "Relax",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/off-the-air/stream.m3u8",
+      "number": "2308"
+    },
+    {
+      "id": "AdultSwimPrimal.us@SD",
+      "name": "Adult Swim Primal (1080p) [Not 24/7]",
+      "group": "Animation",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8",
+      "number": "2309"
+    },
+    {
+      "id": "AdultSwimRickandMorty.us@SD",
+      "name": "Adult Swim Rick and Morty (1080p) [Geo-blocked]",
+      "group": "Animation",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8",
+      "number": "2310"
+    },
+    {
+      "id": "AdultSwimRobotChicken.us@SD",
+      "name": "Adult Swim Robot Chicken (1080p) [Geo-blocked]",
+      "group": "Animation",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8",
+      "number": "2311"
+    },
+    {
+      "id": "AdultSwimSamuraiJack.us@SD",
+      "name": "Adult Swim Samurai Jack (1080p) [Geo-blocked]",
+      "group": "Animation",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8",
+      "number": "2312"
+    },
+    {
+      "id": "AdultSwimTheEricAndreShow.us@SD",
+      "name": "Adult Swim The Eric Andre Show (1080p) [Not 24/7;Geo-blocked]",
+      "group": "Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8",
+      "number": "2313"
+    },
+    {
+      "id": "AdultSwimTheVentureBros.us@SD",
+      "name": "Adult Swim The Venture Bros (1080p) [Geo-blocked]",
+      "group": "Animation",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8",
+      "number": "2314"
+    },
+    {
+      "id": "AdultSwimYourPrettyFaceIsGoingToHell.us@SD",
+      "name": "Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]",
+      "group": "Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8",
+      "number": "2315"
+    },
+    {
+      "id": "CartoonNetwork.us@HDEast",
+      "name": "Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]",
+      "group": "Animation;Kids",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
+      "number": "2316"
+    },
+    {
+      "id": "FreeStuff.us@SD",
+      "name": "Free Stuff (576p) [Not 24/7]",
+      "group": "Animation",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://31u.duckdns.org/hls/stream.m3u8",
+      "number": "2317"
+    },
+    {
+      "id": "BotflixKids.us@HD",
+      "name": "Botflix Kids (1080p)",
+      "group": "Animation;Kids",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://hls.botflix.tv/kids/index.m3u8",
+      "number": "2318"
+    },
+    {
+      "id": "BotflixNewsNetwork.us@HD",
+      "name": "Botflix News Network (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://hls.botflix.tv/bnn/index.m3u8",
+      "number": "2319"
+    },
+    {
+      "id": "PleasantProgramming.us@HD",
+      "name": "Pleasant Programming (1080p)",
+      "group": "Music;Relax",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://hls.botflix.tv/pleasant-programming/index.m3u8",
+      "number": "2320"
+    },
+    {
+      "id": "VH010.us@HD",
+      "name": "VH010 (1080p)",
+      "group": "Music",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://hls.botflix.tv/vh010/index.m3u8",
+      "number": "2321"
+    },
+    {
+      "id": "MaEzerSemayTV.us@SD",
+      "name": "MaEzer Semay TV (1080p)",
+      "group": "Religious",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8",
+      "number": "2322"
     }
   ]
 }
