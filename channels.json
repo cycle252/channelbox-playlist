@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T10:25:31.424721+00:00",
+  "generated_at": "2026-12-10T10:22:03.415702+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -2046,15 +2046,6 @@
       "referrer": "",
       "url": "https://2-fss-2.streamhoster.com/pl_120/206858-4404556-1/playlist.m3u8",
       "number": "320"
-    },
-    {
-      "id": "OANPlus.us@KPVMLD",
-      "name": "OAN Plus KPVM-LD (1080p)",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://2-fss-2.streamhoster.com/pl_118/206858-4404458-1/playlist.m3u8",
-      "number": "321"
     },
     {
       "id": "RealAmericasVoice.us@KPVMLD",
@@ -4460,15 +4451,6 @@
       "number": "1251"
     },
     {
-      "id": "CloudflareTV.us@SD",
-      "name": "Cloudflare TV (720p)",
-      "group": "Education",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://cloudflare.tv/hls/live.m3u8",
-      "number": "1252"
-    },
-    {
       "id": "CMAC1.us@SD",
       "name": "CMAC 1 (720p)",
       "group": "General",
@@ -5340,15 +5322,6 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-65775af3b3801200084a3aa4.m3u8",
       "number": "1377"
-    },
-    {
-      "id": "FernandinaBeachChannel.us@SD",
-      "name": "Fernandina Beach Channel (720p) [Not 24/7]",
-      "group": "Legislative",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8",
-      "number": "1378"
     },
     {
       "id": "FierroaFondoTV.us@SD",
@@ -6474,15 +6447,6 @@
       "referrer": "",
       "url": "https://api.v3.invintus.com/StreamURI/persis/2147483647/KTOO360TV.stream/media.m3u8",
       "number": "1545"
-    },
-    {
-      "id": "LA36.us@SD",
-      "name": "LA36 (1080p)",
-      "group": "Education",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8",
-      "number": "1547"
     },
     {
       "id": "LaVozdeJesusHD.do@HD",
@@ -9345,15 +9309,6 @@
       "referrer": "",
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8",
       "number": "1941"
-    },
-    {
-      "id": "TED.us@SD",
-      "name": "TED (1080p)",
-      "group": "Undefined",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8",
-      "number": "1943"
     },
     {
       "id": "TeenMom.us@SD",
