@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T10:22:03.415702+00:00",
+  "generated_at": "2026-12-11T10:24:48.395435+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -2012,15 +2012,6 @@
       "number": "313"
     },
     {
-      "id": "FoxNewsChannel.us@SD",
-      "name": "Fox News Channel (1080p)",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tvsen6.aynaott.com/foxnews/index.m3u8",
-      "number": "314"
-    },
-    {
       "id": "FoxNewsRadio.us@SD",
       "name": "Fox News Radio (720p)",
       "group": "News",
@@ -3380,15 +3371,6 @@
       "number": "1118"
     },
     {
-      "id": "AXSTV.us@SD",
-      "name": "AXS TV (576p)",
-      "group": "Music",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8",
-      "number": "1119"
-    },
-    {
       "id": "BabySharkTV.us@SD",
       "name": "Baby Shark TV (1080p)",
       "group": "Kids",
@@ -4550,15 +4532,6 @@
       "number": "1263"
     },
     {
-      "id": "CNN.us@SD",
-      "name": "CNN (720p)",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tvsen6.aynaott.com/cnn/index.m3u8",
-      "number": "1265"
-    },
-    {
       "id": "CNNenEspanol.us@SD",
       "name": "CNN en Espanol (1080p)",
       "group": "News",
@@ -4989,15 +4962,6 @@
       "referrer": "",
       "url": "https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8",
       "number": "1326"
-    },
-    {
-      "id": "DetroitChannel21.us@SD",
-      "name": "Detroit Channel 21 (720p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8",
-      "number": "1327"
     },
     {
       "id": "DetroitChannel68.us@SD",
@@ -5547,15 +5511,6 @@
       "referrer": "",
       "url": "https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8",
       "number": "1411"
-    },
-    {
-      "id": "FoxBusinessNetwork.us@SD",
-      "name": "Fox Business Network (576p)",
-      "group": "Business",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tvsen6.aynaott.com/foxbusiness/index.m3u8",
-      "number": "1412"
     },
     {
       "id": "FoxDeportes.us@SD",
@@ -6602,15 +6557,6 @@
       "number": "1570"
     },
     {
-      "id": "LLBNHisLight.us@SD",
-      "name": "LLBN His Light (720p)",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8",
-      "number": "1572"
-    },
-    {
       "id": "LLBNHisWord.us@SD",
       "name": "LLBN His Word (720p)",
       "group": "Religious",
@@ -6618,60 +6564,6 @@
       "referrer": "",
       "url": "https://brightstar-hisword-pull-secure.akamaized.net/brightstarhisword/stream.m3u8",
       "number": "1573"
-    },
-    {
-      "id": "LLBNTVArabic.us@SD",
-      "name": "LLBN TV Arabic (480p)",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8",
-      "number": "1574"
-    },
-    {
-      "id": "LLBNTVChinese.us@SD",
-      "name": "LLBN TV Chinese (480p)",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8",
-      "number": "1575"
-    },
-    {
-      "id": "LLBNTVKorean.us@SD",
-      "name": "LLBN TV Korean (480p)",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://brightstar-korean-pull-secure.akamaized.net/brightstarkorean/stream.m3u8",
-      "number": "1576"
-    },
-    {
-      "id": "LLBNTVLatino.us@SD",
-      "name": "LLBN TV Latino (480p)",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://brightstar-latino-pull-secure.akamaized.net/brightstarlatino/stream.m3u8",
-      "number": "1577"
-    },
-    {
-      "id": "LLBNTVRomanian.us@SD",
-      "name": "LLBN TV Romanian (480p)",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://brightstar-romanian-pull-secure.akamaized.net/brightstarromanian/stream.m3u8",
-      "number": "1578"
-    },
-    {
-      "id": "LLBNTVSouthAsia.us@SD",
-      "name": "LLBN TV South Asia (480p)",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://brightstar-southasia-pull-secure.akamaized.net/brightstarsouthasia/stream.m3u8",
-      "number": "1579"
     },
     {
       "id": "Localish.us@SD",
@@ -7509,15 +7401,6 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8",
       "number": "1702"
-    },
-    {
-      "id": "NFLNetwork.us@SD",
-      "name": "NFL Network (576p)",
-      "group": "Sports",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tvsen6.aynaott.com/nfl/index.m3u8",
-      "number": "1703"
     },
     {
       "id": "NHLNetwork.us@SD",
@@ -10346,15 +10229,6 @@
       "number": "2081"
     },
     {
-      "id": "VBSTV.us@SD",
-      "name": "VBS TV (480p) [Not 24/7]",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tgn.bozztv.com/vbstvcdn/vbstv/ngrp:vbstv_all/playlist.m3u8",
-      "number": "2084"
-    },
-    {
       "id": "VegasLifeTV.us@HD",
       "name": "Vegas Life TV (1080p)",
       "group": "General",
@@ -10895,15 +10769,6 @@
       "number": "2170"
     },
     {
-      "id": "MSNOW.us@SD",
-      "name": "MS NOW (432p)",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tvsen6.aynaott.com/msnbc/index.m3u8",
-      "number": "2171"
-    },
-    {
       "id": "WillametteFallsMediaCenter.us@SD",
       "name": "Willamette Falls Media Center (1080p)",
       "group": "General",
@@ -11093,15 +10958,6 @@
       "number": "2198"
     },
     {
-      "id": "beINSportsUSA.us@SD",
-      "name": "beIN Sports USA (576p)",
-      "group": "Sports",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
-      "number": "2200"
-    },
-    {
       "id": "InTouchPlus.us@HD",
       "name": "InTouch+ (1080p) [Geo-blocked]",
       "group": "Religious",
@@ -11127,24 +10983,6 @@
       "referrer": "",
       "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
       "number": "2203"
-    },
-    {
-      "id": "GolfChannel.us@SD",
-      "name": "Golf Channel (United States) (576p)",
-      "group": "Sports",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
-      "number": "2205"
-    },
-    {
-      "id": "MarqueeSportsNetwork.us@SD",
-      "name": "Marquee Sports Network (576p)",
-      "group": "Sports",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
-      "number": "2206"
     },
     {
       "id": "MeTVToons.us@SD",
