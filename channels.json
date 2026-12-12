@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T10:24:48.395435+00:00",
+  "generated_at": "2026-12-12T10:26:57.400593+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -9853,7 +9853,7 @@
     {
       "id": "TVEInternacionalAmerica.es@HD",
       "name": "TVE Internacional America HD (1080p) [Geo-blocked]",
-      "group": "Undefined",
+      "group": "General;Public",
       "user_agent": "",
       "referrer": "",
       "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8",
