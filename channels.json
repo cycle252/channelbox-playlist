@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T10:23:34.277537+00:00",
+  "generated_at": "2026-12-14T10:24:27.866044+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -1625,15 +1625,6 @@
       "number": "245"
     },
     {
-      "id": "ThePriceIsRight.us@HD",
-      "name": "The Price Is Right",
-      "group": "Entertainment",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-643f035d5a0cd50008361534.m3u8",
-      "number": "246"
-    },
-    {
       "id": "ThePriceIsRightTheBarkerEra.us@SD",
       "name": "The Price Is Right: The Barker Era (720p)",
       "group": "Entertainment",
@@ -2208,15 +2199,6 @@
       "referrer": "",
       "url": "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8",
       "number": "345"
-    },
-    {
-      "id": "Newsy.us@SD",
-      "name": "Newsy (1080p)",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8",
-      "number": "348"
     },
     {
       "id": "OANPlus.us@SD",
@@ -4325,24 +4307,6 @@
       "number": "1239"
     },
     {
-      "id": "CityTVCarlsbad.us@SD",
-      "name": "City TV Carlsbad (720p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://edge-f.swagit.com/live/carlsbadca/live-3-a-1/playlist.m3u8",
-      "number": "1240"
-    },
-    {
-      "id": "CityTVChannel341.us@SD",
-      "name": "City TV Channel 3/41 (360p)",
-      "group": "Legislative",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8",
-      "number": "1241"
-    },
-    {
       "id": "CityTV20SantaMonica.us@SD",
       "name": "CityTV 20 Santa Monica (360p) [Not 24/7]",
       "group": "Legislative",
@@ -4809,15 +4773,6 @@
       "referrer": "",
       "url": "https://livestream.telvue.com/cvtv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
       "number": "1307"
-    },
-    {
-      "id": "CypressChannel36.us@SD",
-      "name": "Cypress Channel 36 (360p)",
-      "group": "Legislative",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://livestream-us-east-edge-2.granicusops.com/live/cypressca/live-1-a/playlist.m3u8",
-      "number": "1308"
     },
     {
       "id": "DangerTV.us@SD",
@@ -6575,15 +6530,6 @@
       "number": "1580"
     },
     {
-      "id": "LogosTV.es@SD",
-      "name": "Logos TV (Spain) (1080p) [Not 24/7]",
-      "group": "Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://streamer1.streamhost.org/salive/logosH/master.m3u8",
-      "number": "1581"
-    },
-    {
       "id": "LogosTV.us@SD",
       "name": "Logos TV (United States) (1080p) [Not 24/7]",
       "group": "Religious",
@@ -6600,15 +6546,6 @@
       "referrer": "",
       "url": "https://5aafcc5de91f1.streamlock.net/logoschannel.com/logoseng/playlist.m3u8",
       "number": "1583"
-    },
-    {
-      "id": "LogosTVKids.es@SD",
-      "name": "Logos TV Kids (720p) [Not 24/7]",
-      "group": "Kids;Religious",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8",
-      "number": "1585"
     },
     {
       "id": "LoveHipHop.us@SD",
@@ -7707,15 +7644,6 @@
       "referrer": "",
       "url": "https://parshls.wns.live/hls/stream.m3u8",
       "number": "1742"
-    },
-    {
-      "id": "PascoTV.us@SD",
-      "name": "Pasco TV (480p)",
-      "group": "Legislative",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://cpcdn.azureedge.net/PASCOCOFLLIVE1/PASCOCOFLLIVE1/playlist.m3u8",
-      "number": "1743"
     },
     {
       "id": "PayamJavanTV.us@SD",
@@ -10103,15 +10031,6 @@
       "number": "2059"
     },
     {
-      "id": "TVSAPublicChannel.us@SD",
-      "name": "TVSA Public Channel (720p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8",
-      "number": "2060"
-    },
-    {
       "id": "TyCSportsUSA.ar@SD",
       "name": "TyC Sports USA",
       "group": "Sports",
@@ -10515,24 +10434,6 @@
       "referrer": "",
       "url": "https://cdn.whiplash.cc/whiplash-2/index.m3u8",
       "number": "2126"
-    },
-    {
-      "id": "WhitePlainsCommunityMedia.us@SD",
-      "name": "White Plains Community Media (360p)",
-      "group": "Undefined",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8",
-      "number": "2127"
-    },
-    {
-      "id": "WHOHTV.us@SD",
-      "name": "WHOH-TV (360p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x3-1-a/playlist.m3u8",
-      "number": "2128"
     },
     {
       "id": "WildNOut.us@SD",
