@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T10:24:27.866044+00:00",
+  "generated_at": "2026-12-15T10:25:36.610424+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -2093,15 +2093,6 @@
       "number": "333"
     },
     {
-      "id": "News12PlusNewYork.us@HD",
-      "name": "News12+ New York (1080p) [Geo-blocked]",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8",
-      "number": "334"
-    },
-    {
       "id": "News12Bronx.us@SD",
       "name": "News12 Bronx (1080p) [Geo-blocked]",
       "group": "News",
@@ -2145,15 +2136,6 @@
       "referrer": "",
       "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https",
       "number": "339"
-    },
-    {
-      "id": "News12NewJersey.us@SD",
-      "name": "News12 New Jersey (1080p) [Geo-blocked]",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https",
-      "number": "340"
     },
     {
       "id": "News12NewYork.us@SD",
@@ -5856,7 +5838,7 @@
     },
     {
       "id": "HLN.us@SD",
-      "name": "HLN (720p)",
+      "name": "HLN (1080p)",
       "group": "News",
       "user_agent": "",
       "referrer": "",
@@ -9174,15 +9156,6 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-5cf96cc422df39f1a338d165.m3u8",
       "number": "1953"
-    },
-    {
-      "id": "TemeculaTV.us@SD",
-      "name": "Temecula TV (1080p)",
-      "group": "Undefined",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8",
-      "number": "1955"
     },
     {
       "id": "Tempe11.us@SD",
