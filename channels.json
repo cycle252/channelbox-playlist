@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T10:21:53.456136+00:00",
+  "generated_at": "2026-12-18T10:22:43.647759+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -2032,7 +2032,7 @@
     {
       "id": "RealAmericasVoice.us@KPVMLD",
       "name": "Real America's Voice KPVM-LD (1080p)",
-      "group": "Undefined",
+      "group": "News",
       "user_agent": "",
       "referrer": "",
       "url": "https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8",
@@ -3742,7 +3742,7 @@
     {
       "id": "Bravo.us@East",
       "name": "Bravo (720p)",
-      "group": "Undefined",
+      "group": "Entertainment;Lifestyle",
       "user_agent": "",
       "referrer": "",
       "url": "http://41.205.93.154/BRAVO/index.m3u8",
@@ -5027,15 +5027,6 @@
       "number": "1348"
     },
     {
-      "id": "EBSMusika.us@SD",
-      "name": "EBS Musika (720p)",
-      "group": "Music",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8",
-      "number": "1350"
-    },
-    {
       "id": "ElbesharaGTV.us@SD",
       "name": "Elbeshara GTV (1080p) [Not 24/7]",
       "group": "Religious",
@@ -5574,15 +5565,6 @@
       "referrer": "",
       "url": "https://2-fss-1.streamhoster.com/pl_122/amlst:206018-2645902/playlist.m3u8",
       "number": "1431"
-    },
-    {
-      "id": "GiggleMug.us@SD",
-      "name": "Giggle Mug (576p)",
-      "group": "Kids",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8",
-      "number": "1432"
     },
     {
       "id": "Glendale11AZ.us@SD",
@@ -8116,7 +8098,7 @@
     {
       "id": "Portlandia.us@SD",
       "name": "Portlandia (1080p)",
-      "group": "Undefined",
+      "group": "Comedy",
       "user_agent": "",
       "referrer": "",
       "url": "https://amc-portlandia-1-us.vizio.wurl.tv/playlist.m3u8",
@@ -8278,7 +8260,7 @@
     {
       "id": "RealAmericasVoice.us@SD",
       "name": "Real America's Voice (1080p)",
-      "group": "Undefined",
+      "group": "News",
       "user_agent": "",
       "referrer": "",
       "url": "https://stream.weathernationtv.com/RAVStirr_poekxujeisurekugzezyg/O1/playlistSCTE35.m3u8",
@@ -8593,7 +8575,7 @@
     {
       "id": "SECNetwork.us@SD",
       "name": "SEC Network (1080p)",
-      "group": "Undefined",
+      "group": "Sports",
       "user_agent": "",
       "referrer": "",
       "url": "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8",
@@ -9637,7 +9619,7 @@
     {
       "id": "TribecaChannel.us@SD",
       "name": "Tribeca Channel (1080p) [Geo-blocked]",
-      "group": "Undefined",
+      "group": "Movies",
       "user_agent": "",
       "referrer": "",
       "url": "https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8",
@@ -9673,7 +9655,7 @@
     {
       "id": "truTV.us@East",
       "name": "truTV (720p) [Geo-blocked]",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
@@ -9682,7 +9664,7 @@
     {
       "id": "truTV.us@West",
       "name": "truTV West (720p) [Geo-blocked]",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8",
@@ -9691,7 +9673,7 @@
     {
       "id": "TUDN.us@SD",
       "name": "TUDN (United States) (1080p) [Geo-blocked]",
-      "group": "Undefined",
+      "group": "Sports",
       "user_agent": "",
       "referrer": "",
       "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8",
@@ -10609,7 +10591,7 @@
     {
       "id": "YuGiOhenespanol.us@SD",
       "name": "Yu-Gi-Oh! en espanol (1080p)",
-      "group": "Undefined",
+      "group": "Animation",
       "user_agent": "",
       "referrer": "",
       "url": "https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8",
@@ -11302,7 +11284,7 @@
     {
       "id": "IONMystery.us@SD",
       "name": "ION Mystery (1080p)",
-      "group": "Undefined",
+      "group": "Entertainment",
       "user_agent": "",
       "referrer": "",
       "url": "https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8",
