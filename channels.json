@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T10:22:43.647759+00:00",
+  "generated_at": "2026-12-19T10:23:42.256676+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -1922,15 +1922,6 @@
       "number": "293"
     },
     {
-      "id": "BEKNews.us@SD",
-      "name": "BEK News (720p)",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8",
-      "number": "294"
-    },
-    {
       "id": "BlackNewsChannel.us@SD",
       "name": "Black News Channel (1080p)",
       "group": "News",
@@ -3452,15 +3443,6 @@
       "number": "1142"
     },
     {
-      "id": "BEKSports.us@West",
-      "name": "BEK Sports West (720p)",
-      "group": "Sports",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8",
-      "number": "1143"
-    },
-    {
       "id": "BellatorMMA.us@SD",
       "name": "Bellator MMA",
       "group": "Sports",
@@ -3903,11 +3885,11 @@
     },
     {
       "id": "CartoonNetwork.us@East",
-      "name": "Cartoon Network (United States) [Not 24/7;Geo-blocked]",
+      "name": "Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]",
       "group": "Animation;Kids",
       "user_agent": "",
       "referrer": "",
-      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
       "number": "1195"
     },
     {
@@ -6575,15 +6557,6 @@
       "number": "1594"
     },
     {
-      "id": "MagnificentMoviesNetwork.us@SD",
-      "name": "Magnificent Movies Network",
-      "group": "Movies;Shop",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8",
-      "number": "1595"
-    },
-    {
       "id": "MajestadTV.us@SD",
       "name": "Majestad TV (480p) [Not 24/7]",
       "group": "Religious",
@@ -6888,15 +6861,6 @@
       "referrer": "",
       "url": "https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8",
       "number": "1637"
-    },
-    {
-      "id": "MonroeCommunityMediaPublicAccessChannel.us@SD",
-      "name": "Monroe Community Media Public Access Channel (1920p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8",
-      "number": "1638"
     },
     {
       "id": "MonroeCountyTV.us@SD",
@@ -9069,7 +9033,7 @@
     },
     {
       "id": "TCM.us@East",
-      "name": "TCM (720p) [Geo-blocked]",
+      "name": "TCM (United States) (720p) [Geo-blocked]",
       "group": "Classic;Movies",
       "user_agent": "",
       "referrer": "",
@@ -9078,7 +9042,7 @@
     },
     {
       "id": "TCM.us@West",
-      "name": "TCM West (720p) [Geo-blocked]",
+      "name": "TCM (United States) West (720p) [Geo-blocked]",
       "group": "Classic;Movies",
       "user_agent": "",
       "referrer": "",
@@ -10051,7 +10015,7 @@
     {
       "id": "Univision.us@East",
       "name": "Univision (1080p) [Geo-blocked]",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8",
@@ -10060,7 +10024,7 @@
     {
       "id": "Univision.us@KMEXDT",
       "name": "Univision KMEX-DT (1080p) [Geo-blocked]",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8",
@@ -10069,7 +10033,7 @@
     {
       "id": "Univision.us@West",
       "name": "Univision West (1080p) [Geo-blocked]",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8",
@@ -10078,7 +10042,7 @@
     {
       "id": "Univision.us@WLTVDT",
       "name": "Univision WLTV-DT (720p)",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "http://168.228.44.241:9997/play/a09d/index.m3u8",
@@ -10177,7 +10141,7 @@
     {
       "id": "VICETV.us@SD",
       "name": "VICE TV (1080p)",
-      "group": "Undefined",
+      "group": "Documentary",
       "user_agent": "",
       "referrer": "",
       "url": "http://23.237.104.106:8080/USA_VICETV/index.m3u8",
@@ -10517,15 +10481,6 @@
       "number": "2142"
     },
     {
-      "id": "WVCULP.us@SD",
-      "name": "WVCU-LP (1080p)",
-      "group": "Music",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8",
-      "number": "2144"
-    },
-    {
       "id": "WVVHCD181.us@HD",
       "name": "WVVH-CD 18.1 (720p)",
       "group": "Undefined",
@@ -10626,7 +10581,7 @@
     },
     {
       "id": "AdultSwim.us@West",
-      "name": "Adult Swim West [Not 24/7;Geo-blocked]",
+      "name": "Adult Swim West (720p) [Not 24/7;Geo-blocked]",
       "group": "Entertainment",
       "user_agent": "",
       "referrer": "",
@@ -11607,7 +11562,7 @@
     },
     {
       "id": "AdultSwim.us@East",
-      "name": "Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+      "name": "Adult Swim (720p) [Not 24/7;Geo-blocked]",
       "group": "Entertainment",
       "user_agent": "",
       "referrer": "",
@@ -11697,7 +11652,7 @@
     },
     {
       "id": "AdultSwimPrimal.us@SD",
-      "name": "Adult Swim Primal (1080p) [Not 24/7]",
+      "name": "Adult Swim Primal (1080p) [Not 24/7;Geo-blocked]",
       "group": "Animation",
       "user_agent": "",
       "referrer": "",
