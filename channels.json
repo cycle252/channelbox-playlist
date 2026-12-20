@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T10:23:42.256676+00:00",
+  "generated_at": "2026-12-20T10:24:31.252258+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "id": "Fox.us@WHBQTV",
-      "name": "Fox (United States) WHBQ-TV (1080p)",
+      "name": "Fox WHBQ-TV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -2229,7 +2229,7 @@
     },
     {
       "id": "Fox.us@WJBK",
-      "name": "Fox (United States) WJBK (1080p)",
+      "name": "Fox WJBK (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -3731,15 +3731,6 @@
       "number": "1175"
     },
     {
-      "id": "BrevardGovernmentAccessTV.us@SD",
-      "name": "Brevard Government Access TV (720p)",
-      "group": "Legislative",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8",
-      "number": "1176"
-    },
-    {
       "id": "BusinessRockstars.us@SD",
       "name": "Business Rockstars (720p)",
       "group": "Business",
@@ -4458,15 +4449,6 @@
       "referrer": "",
       "url": "http://45.70.201.81:8000/play/a014/index.m3u8",
       "number": "1271"
-    },
-    {
-      "id": "CommunityTVChannel189.us@SD",
-      "name": "CommunityTV Channel 189 (1080p) [Geo-blocked]",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8",
-      "number": "1273"
     },
     {
       "id": "ConcordTV.us@SD",
@@ -5271,7 +5253,7 @@
     },
     {
       "id": "Fox.us@KBSI",
-      "name": "Fox (United States) KBSI (720p) [Not 24/7]",
+      "name": "Fox KBSI (720p) [Not 24/7]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5280,7 +5262,7 @@
     },
     {
       "id": "Fox.us@KCPQ",
-      "name": "Fox (United States) KCPQ (1080p)",
+      "name": "Fox KCPQ (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5289,7 +5271,7 @@
     },
     {
       "id": "Fox.us@KDFW",
-      "name": "Fox (United States) KDFW (1080p)",
+      "name": "Fox KDFW (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5298,7 +5280,7 @@
     },
     {
       "id": "Fox.us@KRIV",
-      "name": "Fox (United States) KRIV (1080p)",
+      "name": "Fox KRIV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5307,7 +5289,7 @@
     },
     {
       "id": "Fox.us@KSAZTV",
-      "name": "Fox (United States) KSAZ-TV (1080p)",
+      "name": "Fox KSAZ-TV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5316,7 +5298,7 @@
     },
     {
       "id": "Fox.us@KTBC",
-      "name": "Fox (United States) KTBC (1080p)",
+      "name": "Fox KTBC (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5325,7 +5307,7 @@
     },
     {
       "id": "Fox.us@KTTV",
-      "name": "Fox (United States) KTTV (1080p)",
+      "name": "Fox KTTV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5334,7 +5316,7 @@
     },
     {
       "id": "Fox.us@WFTXTV",
-      "name": "Fox (United States) WFTX-TV (720p)",
+      "name": "Fox WFTX-TV (720p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5343,7 +5325,7 @@
     },
     {
       "id": "Fox.us@WFXT",
-      "name": "Fox (United States) WFXT (1080p) [Geo-blocked]",
+      "name": "Fox WFXT (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5352,7 +5334,7 @@
     },
     {
       "id": "Fox.us@WITI",
-      "name": "Fox (United States) WITI (1080p)",
+      "name": "Fox WITI (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5361,7 +5343,7 @@
     },
     {
       "id": "Fox.us@WNYW",
-      "name": "Fox (United States) WNYW (1080p)",
+      "name": "Fox WNYW (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5370,7 +5352,7 @@
     },
     {
       "id": "Fox.us@WTTG",
-      "name": "Fox (United States) WTTG (1080p)",
+      "name": "Fox WTTG (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5379,7 +5361,7 @@
     },
     {
       "id": "Fox.us@WTVT",
-      "name": "Fox (United States) WTVT (1080p)",
+      "name": "Fox WTVT (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5388,7 +5370,7 @@
     },
     {
       "id": "Fox.us@WTXFTV",
-      "name": "Fox (United States) WTXF-TV (1080p)",
+      "name": "Fox WTXF-TV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5397,7 +5379,7 @@
     },
     {
       "id": "Fox.us@WXXVTV",
-      "name": "Fox (United States) WXXV-TV (720p)",
+      "name": "Fox WXXV-TV (720p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -6854,15 +6836,6 @@
       "number": "1634"
     },
     {
-      "id": "MonroeCommunityMediaEducationChannel.us@SD",
-      "name": "Monroe Community Media Education Channel (1920p)",
-      "group": "Education",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8",
-      "number": "1637"
-    },
-    {
       "id": "MonroeCountyTV.us@SD",
       "name": "Monroe County TV (1080p)",
       "group": "Legislative",
@@ -7743,15 +7716,6 @@
       "referrer": "",
       "url": "https://livestream.telvue.com/pacificaca2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
       "number": "1767"
-    },
-    {
-      "id": "PCTChannel27.us@SD",
-      "name": "PCT Channel 27 (720p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "number": "1768"
     },
     {
       "id": "PCTV26.us@SD",
@@ -9493,7 +9457,7 @@
     {
       "id": "TLN.ca@KQSL",
       "name": "TLN KQSL (720p)",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8",
@@ -11112,7 +11076,7 @@
     },
     {
       "id": "Fox.us@KMSPTV",
-      "name": "Fox (United States) KMSP-TV (1080p) [Geo-blocked]",
+      "name": "Fox KMSP-TV (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11121,7 +11085,7 @@
     },
     {
       "id": "Fox.us@KSTU",
-      "name": "Fox (United States) KSTU (1080p)",
+      "name": "Fox KSTU (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11130,7 +11094,7 @@
     },
     {
       "id": "Fox.us@KVVUTV",
-      "name": "Fox (United States) KVVU-TV (1080p) [Geo-blocked]",
+      "name": "Fox KVVU-TV (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11139,7 +11103,7 @@
     },
     {
       "id": "Fox.us@WAGATV",
-      "name": "Fox (United States) WAGA-TV (1080p)",
+      "name": "Fox WAGA-TV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11148,7 +11112,7 @@
     },
     {
       "id": "Fox.us@WALATV",
-      "name": "Fox (United States) WALA-TV (1080p) [Geo-blocked]",
+      "name": "Fox WALA-TV (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11157,7 +11121,7 @@
     },
     {
       "id": "Fox.us@WBRC",
-      "name": "Fox (United States) WBRC (1080p) [Geo-blocked]",
+      "name": "Fox WBRC (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11166,7 +11130,7 @@
     },
     {
       "id": "Fox.us@WHNS",
-      "name": "Fox (United States) WHNS (1080p) [Geo-blocked]",
+      "name": "Fox WHNS (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11175,7 +11139,7 @@
     },
     {
       "id": "Fox.us@WVUEDT",
-      "name": "Fox (United States) WVUE-DT (1080p) [Geo-blocked]",
+      "name": "Fox WVUE-DT (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11184,7 +11148,7 @@
     },
     {
       "id": "Fox.us@WXIXTV",
-      "name": "Fox (United States) WXIX-TV (1080p) [Geo-blocked]",
+      "name": "Fox WXIX-TV (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11193,7 +11157,7 @@
     },
     {
       "id": "Fox.us@WXMI",
-      "name": "Fox (United States) WXMI (1080p)",
+      "name": "Fox WXMI (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11453,15 +11417,6 @@
       "number": "2284"
     },
     {
-      "id": "FMHMovies.us@SD",
-      "name": "FMH Movies (1080p)",
-      "group": "Movies",
-      "user_agent": "",
-      "referrer": "",
-      "url": "http://45.186.254.75:8000/play/a07j/index.m3u8",
-      "number": "2285"
-    },
-    {
       "id": "RetrovisionTV.do@HD",
       "name": "Retro vision TV (720p) [Not 24/7]",
       "group": "General",
@@ -11490,7 +11445,7 @@
     },
     {
       "id": "Fox.us@WDRB",
-      "name": "Fox (United States) WDRB (1080p)",
+      "name": "Fox WDRB (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
