@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T10:24:31.252258+00:00",
+  "generated_at": "2026-12-21T10:26:21.858895+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -1366,7 +1366,7 @@
     {
       "id": "UniMas.us@KFTRDT",
       "name": "UniMas KFTR-DT (1080p) [Geo-blocked]",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8",
@@ -3796,7 +3796,7 @@
     {
       "id": "BYUTV.us@SD",
       "name": "BYU TV (1080p)",
-      "group": "Undefined",
+      "group": "Family;Religious",
       "user_agent": "",
       "referrer": "",
       "url": "https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8",
@@ -3876,11 +3876,11 @@
     },
     {
       "id": "CartoonNetwork.us@East",
-      "name": "Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]",
+      "name": "Cartoon Network (United States) (1080p)",
       "group": "Animation;Kids",
       "user_agent": "",
       "referrer": "",
-      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8",
       "number": "1195"
     },
     {
@@ -4404,15 +4404,6 @@
       "referrer": "",
       "url": "http://23.237.104.106:8080/USA_CMT/index.m3u8",
       "number": "1261"
-    },
-    {
-      "id": "CMTEqualPlay.us@SD",
-      "name": "CMT Equal Play (720p)",
-      "group": "Music",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8",
-      "number": "1262"
     },
     {
       "id": "CMTV.us@SD",
@@ -5037,11 +5028,11 @@
     },
     {
       "id": "ESPN2.us@SD",
-      "name": "ESPN 2 (United States) (720p)",
+      "name": "ESPN 2 (1080p)",
       "group": "Sports",
       "user_agent": "",
       "referrer": "",
-      "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
+      "url": "http://23.237.104.27:8080/USA_ESPN2/index.m3u8",
       "number": "1358"
     },
     {
@@ -5106,15 +5097,6 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-699c1b4c9c3b075ecd513139.m3u8",
       "number": "1371"
-    },
-    {
-      "id": "FashionFinds.us@SD",
-      "name": "Fashion Finds (720p)",
-      "group": "Lifestyle;Shop",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8",
-      "number": "1372"
     },
     {
       "id": "FastTV.us@SD",
@@ -6112,7 +6094,7 @@
       "group": "Religious",
       "user_agent": "",
       "referrer": "",
-      "url": "https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8",
+      "url": "https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8",
       "number": "1513"
     },
     {
@@ -8062,7 +8044,7 @@
     {
       "id": "PursuitChannel.us@SD",
       "name": "Pursuit Channel (720p)",
-      "group": "Undefined",
+      "group": "Outdoor",
       "user_agent": "",
       "referrer": "",
       "url": "https://a-cdn.klowdtv.com/live3/pursuit_720p/playlist.m3u8",
@@ -8236,7 +8218,7 @@
       "group": "Documentary",
       "user_agent": "",
       "referrer": "",
-      "url": "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8",
       "number": "1834"
     },
     {
@@ -8278,7 +8260,7 @@
     {
       "id": "Revolt.us@SD",
       "name": "Revolt (720p)",
-      "group": "Undefined",
+      "group": "Music",
       "user_agent": "",
       "referrer": "",
       "url": "http://23.237.104.106:8080/USA_REVOLT/index.m3u8",
@@ -8359,7 +8341,7 @@
     {
       "id": "RVTV.us@HD",
       "name": "RVTV (1080p)",
-      "group": "Undefined",
+      "group": "Shop",
       "user_agent": "",
       "referrer": "",
       "url": "https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8",
@@ -9230,15 +9212,6 @@
       "number": "1976"
     },
     {
-      "id": "TheDoctors.us@HD",
-      "name": "The Doctors (720p) [Geo-blocked]",
-      "group": "Series",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Doctors/index.m3u8",
-      "number": "1977"
-    },
-    {
       "id": "TheHillTV.us@SD",
       "name": "The Hill TV (1080p)",
       "group": "Undefined",
@@ -9943,7 +9916,7 @@
     {
       "id": "UniMas.us@KUVNDT",
       "name": "UniMas KUVN-DT (1080p)",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8",
@@ -9952,7 +9925,7 @@
     {
       "id": "UniMas.us@Mountain",
       "name": "UniMas Mountain (1080p)",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "http://168.228.44.241:9997/play/a09e/index.m3u8",
@@ -9961,7 +9934,7 @@
     {
       "id": "UniMas.us@WFUTDT",
       "name": "UniMas WFUT-DT (720p) [Geo-blocked]",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8",
@@ -9970,7 +9943,7 @@
     {
       "id": "UniMas.us@WXTVDT",
       "name": "UniMas WXTV-DT (1080p)",
-      "group": "Undefined",
+      "group": "General",
       "user_agent": "",
       "referrer": "",
       "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8",
@@ -10351,7 +10324,7 @@
       "group": "Sports",
       "user_agent": "",
       "referrer": "",
-      "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8",
+      "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8",
       "number": "2131"
     },
     {
@@ -10429,7 +10402,7 @@
     {
       "id": "WorldHarvestTV.us@SD",
       "name": "World Harvest TV (360p)",
-      "group": "Undefined",
+      "group": "Religious",
       "user_agent": "",
       "referrer": "",
       "url": "https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8",
@@ -10717,7 +10690,7 @@
     {
       "id": "TheGrioTV.us@SD",
       "name": "TheGrio TV (720p)",
-      "group": "Undefined",
+      "group": "Entertainment",
       "user_agent": "",
       "referrer": "",
       "url": "https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8",
@@ -10834,7 +10807,7 @@
     {
       "id": "TheGrioTV.us@FAST",
       "name": "TheGrio TV FAST (1080p)",
-      "group": "Undefined",
+      "group": "Entertainment",
       "user_agent": "",
       "referrer": "",
       "url": "https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8",
