@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T10:22:46.457378+00:00",
+  "generated_at": "2026-12-23T10:27:55.500749+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -471,6 +471,15 @@
       "referrer": "",
       "url": "https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8",
       "number": "54"
+    },
+    {
+      "id": "LifetimeMovies.us@East",
+      "name": "Lifetime Movies (1080p)",
+      "group": "Movies",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.27:8080/USA_LMN/index.m3u8",
+      "number": "55"
     },
     {
       "id": "MadeInHollywood.us@SD",
@@ -1049,6 +1058,15 @@
       "number": "147"
     },
     {
+      "id": "BBCAmerica.us@East",
+      "name": "BBC America (1080p)",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8",
+      "number": "148"
+    },
+    {
       "id": "BestofDrPhil.us@SD",
       "name": "Best of Dr Phil (1080p)",
       "group": "Entertainment",
@@ -1238,6 +1256,15 @@
       "number": "172"
     },
     {
+      "id": "ElectricNow.us@SD",
+      "name": "Electric Now (1080p) [Geo-blocked]",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://pb-aexv6wqzkg929.akamaized.net/ElectricNOW.m3u8",
+      "number": "175"
+    },
+    {
       "id": "EstrellaTV.us@SD",
       "name": "Estrella TV (1080p)",
       "group": "Entertainment",
@@ -1328,12 +1355,21 @@
       "number": "191"
     },
     {
+      "id": "ImpactNetwork.us@SD",
+      "name": "Impact Network (720p)",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8",
+      "number": "192"
+    },
+    {
       "id": "IONTV.us@East",
       "name": "ION TV (1080p)",
       "group": "Entertainment",
       "user_agent": "",
       "referrer": "",
-      "url": "https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8",
       "number": "194"
     },
     {
@@ -1623,6 +1659,15 @@
       "referrer": "",
       "url": "https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8",
       "number": "245"
+    },
+    {
+      "id": "ThePriceIsRight.us@HD",
+      "name": "The Price Is Right",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-643f035d5a0cd50008361534.m3u8",
+      "number": "246"
     },
     {
       "id": "ThePriceIsRightTheBarkerEra.us@SD",
@@ -1994,6 +2039,15 @@
       "number": "313"
     },
     {
+      "id": "FoxNewsChannel.us@SD",
+      "name": "Fox News Channel",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "https://usnewson.com",
+      "url": "https://p14.usnlive.com/stream/foxnews.m3u8",
+      "number": "314"
+    },
+    {
       "id": "FoxNewsRadio.us@SD",
       "name": "Fox News Radio (720p)",
       "group": "News",
@@ -2019,6 +2073,15 @@
       "referrer": "",
       "url": "https://2-fss-2.streamhoster.com/pl_120/206858-4404556-1/playlist.m3u8",
       "number": "320"
+    },
+    {
+      "id": "OANPlus.us@KPVMLD",
+      "name": "OAN Plus KPVM-LD (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://2-fss-2.streamhoster.com/pl_118/206858-4404458-1/playlist.m3u8",
+      "number": "321"
     },
     {
       "id": "RealAmericasVoice.us@KPVMLD",
@@ -2118,6 +2181,15 @@
       "referrer": "",
       "url": "https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8",
       "number": "353"
+    },
+    {
+      "id": "RTenEspanol.ru@SD",
+      "name": "RT en Espanol (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://168.196.127.137:6001/play/a0a9/index.m3u8",
+      "number": "354"
     },
     {
       "id": "SalemNewsChannel.us@SD",
@@ -2343,6 +2415,15 @@
       "referrer": "",
       "url": "https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8",
       "number": "412"
+    },
+    {
+      "id": "Laff.us@SD",
+      "name": "Laff (576p)",
+      "group": "Comedy",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8",
+      "number": "413"
     },
     {
       "id": "Telemundo.us@WTMOCD",
@@ -2712,6 +2793,15 @@
       "referrer": "",
       "url": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
       "number": "1048"
+    },
+    {
+      "id": "ACCNetwork.us@SD",
+      "name": "ACC Network (1080p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.106:8080/USA_ACCN/index.m3u8",
+      "number": "1049"
     },
     {
       "id": "Access4PAC.us@SD",
@@ -3552,11 +3642,11 @@
     },
     {
       "id": "BigTenNetwork.us@SD",
-      "name": "Big Ten Network (720p)",
+      "name": "Big Ten Network (1080p)",
       "group": "Sports",
       "user_agent": "",
       "referrer": "",
-      "url": "http://23.237.104.106:8080/USA_BTN/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8",
       "number": "1156"
     },
     {
@@ -3729,6 +3819,15 @@
       "referrer": "",
       "url": "http://41.205.93.154/BRAVO/index.m3u8",
       "number": "1175"
+    },
+    {
+      "id": "BritBoxMysteries.us@SD",
+      "name": "BritBox Mysteries (1080p)",
+      "group": "Documentary",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8",
+      "number": "1177"
     },
     {
       "id": "BusinessRockstars.us@SD",
@@ -4398,12 +4497,21 @@
     },
     {
       "id": "CMT.us@East",
-      "name": "CMT (720p)",
+      "name": "CMT (1080p)",
       "group": "Music",
       "user_agent": "",
       "referrer": "",
-      "url": "http://23.237.104.106:8080/USA_CMT/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8",
       "number": "1261"
+    },
+    {
+      "id": "CMTEqualPlay.us@SD",
+      "name": "CMT Equal Play (720p)",
+      "group": "Music",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8",
+      "number": "1262"
     },
     {
       "id": "CMTV.us@SD",
@@ -4433,6 +4541,15 @@
       "number": "1268"
     },
     {
+      "id": "ColdCaseFiles.us@SD",
+      "name": "Cold Case Files (1080p) [Geo-blocked]",
+      "group": "Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8",
+      "number": "1269"
+    },
+    {
       "id": "ComercioTV.us@SD",
       "name": "Comercio TV (1080p)",
       "group": "General",
@@ -4440,6 +4557,15 @@
       "referrer": "",
       "url": "http://45.70.201.81:8000/play/a014/index.m3u8",
       "number": "1271"
+    },
+    {
+      "id": "CommunityTVChannel189.us@SD",
+      "name": "CommunityTV Channel 189 (360p) [Geo-blocked]",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-tacm.cablecast.tv/live-3/live/stream-1/live.m3u8",
+      "number": "1273"
     },
     {
       "id": "ConcordTV.us@SD",
@@ -4521,6 +4647,42 @@
       "referrer": "",
       "url": "https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8",
       "number": "1284"
+    },
+    {
+      "id": "CreaTVChannel15.us@SD",
+      "name": "CreaTV Channel 15 (720p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8",
+      "number": "1285"
+    },
+    {
+      "id": "CreaTVChannel27.us@SD",
+      "name": "CreaTV Channel 27 (720p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8",
+      "number": "1286"
+    },
+    {
+      "id": "CreaTVChannel28.us@SD",
+      "name": "CreaTV Channel 28 (720p)",
+      "group": "Education",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8",
+      "number": "1287"
+    },
+    {
+      "id": "CreaTVChannel30.us@SD",
+      "name": "CreaTV Channel 30 (720p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-creatv.cablecast.tv/live-16/live/stream-3/live.m3u8",
+      "number": "1288"
     },
     {
       "id": "Crime360.us@SD",
@@ -4748,6 +4910,15 @@
       "number": "1314"
     },
     {
+      "id": "DaystarTVEspanol.us@SD",
+      "name": "Daystar TV Espanol (720p)",
+      "group": "Religious",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8",
+      "number": "1315"
+    },
+    {
       "id": "DCCouncilHearingRoom120.us@SD",
       "name": "DC Council Hearing Room 120 (1080p)",
       "group": "Legislative",
@@ -4838,6 +5009,24 @@
       "number": "1326"
     },
     {
+      "id": "DetroitChannel21.us@SD",
+      "name": "Detroit Channel 21 (720p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8",
+      "number": "1327"
+    },
+    {
+      "id": "DetroitChannel22.us@SD",
+      "name": "Detroit Channel 22 (720p)",
+      "group": "Education",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8",
+      "number": "1328"
+    },
+    {
       "id": "DetroitChannel68.us@SD",
       "name": "Detroit Channel 68 (720p)",
       "group": "General",
@@ -4872,6 +5061,24 @@
       "referrer": "",
       "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
       "number": "1332"
+    },
+    {
+      "id": "DisneyJunior.us@East",
+      "name": "Disney Junior (United States) (720p)",
+      "group": "Kids",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8",
+      "number": "1333"
+    },
+    {
+      "id": "DisneyXD.us@East",
+      "name": "Disney XD (United States) (720p)",
+      "group": "Kids",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
+      "number": "1334"
     },
     {
       "id": "DistrictofColumbiaNetwork.us@SD",
@@ -4917,6 +5124,15 @@
       "referrer": "",
       "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
       "number": "1339"
+    },
+    {
+      "id": "DogtheBountyHunter.us@US",
+      "name": "Dog the Bounty Hunter (720p)",
+      "group": "Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8",
+      "number": "1341"
     },
     {
       "id": "DontTellTheBride.uk@SD",
@@ -4982,6 +5198,24 @@
       "number": "1348"
     },
     {
+      "id": "EbonyTVbyLionsgate.us@SD",
+      "name": "Ebony TV by Lionsgate (1080p) [Geo-blocked]",
+      "group": "Movies;Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8",
+      "number": "1349"
+    },
+    {
+      "id": "EBSMusika.us@SD",
+      "name": "EBS Musika (720p)",
+      "group": "Music",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8",
+      "number": "1350"
+    },
+    {
       "id": "ElbesharaGTV.us@SD",
       "name": "Elbeshara GTV (1080p) [Not 24/7]",
       "group": "Religious",
@@ -5036,6 +5270,24 @@
       "number": "1358"
     },
     {
+      "id": "ESPN.us@SD",
+      "name": "ESPN (United States) (1080p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8",
+      "number": "1359"
+    },
+    {
+      "id": "ESPNU.us@SD",
+      "name": "ESPNU (720p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8",
+      "number": "1361"
+    },
+    {
       "id": "ESPNU.us@HD",
       "name": "ESPNU HD (720p)",
       "group": "Sports",
@@ -5043,6 +5295,15 @@
       "referrer": "",
       "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
       "number": "1362"
+    },
+    {
+      "id": "EstrellaTV.us@WMBCTV",
+      "name": "Estrella TV WMBC-TV (720p)",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://d029dcec.kazmazpaz.ru/iptv/GVR4V8HYAGBS5V/1098/manifest.m3u8",
+      "number": "1364"
     },
     {
       "id": "EWTN.us@English",
@@ -5144,6 +5405,15 @@
       "number": "1377"
     },
     {
+      "id": "FernandinaBeachChannel.us@SD",
+      "name": "Fernandina Beach Channel (720p) [Not 24/7]",
+      "group": "Legislative",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8",
+      "number": "1378"
+    },
+    {
       "id": "FierroaFondoTV.us@SD",
       "name": "Fierro a Fondo TV (1080p)",
       "group": "Auto",
@@ -5232,6 +5502,15 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8",
       "number": "1389"
+    },
+    {
+      "id": "Fox.us@East",
+      "name": "Fox (1080p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.27:8080/USA_FOX/index.m3u8",
+      "number": "1390"
     },
     {
       "id": "Fox.us@KBSI",
@@ -5576,6 +5855,15 @@
       "number": "1445"
     },
     {
+      "id": "GoTraveler.us@SD",
+      "name": "GoTraveler (720p) [Geo-blocked]",
+      "group": "Travel",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://amg09501-amg09501c1-klowdtv-us-2398.playouts.now.amagi.tv/playlist/amg09501-quester-gotraveler-klowdtvus/playlist.m3u8",
+      "number": "1446"
+    },
+    {
       "id": "GovernmentTV16.us@SD",
       "name": "Government TV 16 (720p)",
       "group": "Legislative",
@@ -5612,6 +5900,15 @@
       "number": "1450"
     },
     {
+      "id": "GunAzTV.us@SD",
+      "name": "GunAz TV",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://tv.gunaz.tv/hls/live.m3u8",
+      "number": "1451"
+    },
+    {
       "id": "Gunsmoke.us@SD",
       "name": "Gunsmoke",
       "group": "Series",
@@ -5619,6 +5916,15 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8",
       "number": "1452"
+    },
+    {
+      "id": "HallmarkChannel.us@East",
+      "name": "Hallmark Channel (1080p)",
+      "group": "Family",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.27:8080/USA_HALLMARK/index.m3u8",
+      "number": "1453"
     },
     {
       "id": "HappyDays.us@SD",
@@ -5826,6 +6132,15 @@
       "referrer": "",
       "url": "https://jstre.am/live/jsl:EC0Mq0i6HJU.m3u8",
       "number": "1482"
+    },
+    {
+      "id": "HopeChannelInterAmericaEnglish.us@SD",
+      "name": "Hope Channel Inter-America English (1080p)",
+      "group": "Religious",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://jstre.am/live/jsl:UP9KAdlVrm8.m3u8",
+      "number": "1483"
     },
     {
       "id": "HopeChannelInternational.us@SD",
@@ -6242,6 +6557,15 @@
       "number": "1545"
     },
     {
+      "id": "LA36.us@SD",
+      "name": "LA36 (1080p)",
+      "group": "Education",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8",
+      "number": "1547"
+    },
+    {
       "id": "LaVozdeJesusHD.do@HD",
       "name": "La Voz de Jesus HD (720p) [Not 24/7]",
       "group": "Religious",
@@ -6411,6 +6735,15 @@
       "referrer": "",
       "url": "https://dnmfq3sh1jipj.cloudfront.net/DisneyLocalish.m3u8",
       "number": "1580"
+    },
+    {
+      "id": "LogosTV.es@SD",
+      "name": "Logos TV (Spain) (1080p) [Not 24/7]",
+      "group": "Religious",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://streamer1.streamhost.org/salive/logosH/master.m3u8",
+      "number": "1581"
     },
     {
       "id": "LogosTV.us@SD",
@@ -6798,6 +7131,24 @@
       "referrer": "",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wfld-lgus/playlist.m3u8",
       "number": "1634"
+    },
+    {
+      "id": "MNT.us@WWORTV",
+      "name": "MNT WWOR-TV",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://37c18028.akadatel.com/iptv/T6XNCP6L7LLKPD/1088/mpegts",
+      "number": "1635"
+    },
+    {
+      "id": "MonroeCommunityMediaEducationChannel.us@SD",
+      "name": "Monroe Community Media Education Channel (1080p)",
+      "group": "Education",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8",
+      "number": "1637"
     },
     {
       "id": "MonroeCountyTV.us@SD",
@@ -7196,6 +7547,15 @@
       "number": "1702"
     },
     {
+      "id": "NFLNetwork.us@SD",
+      "name": "NFL Network (1080p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8",
+      "number": "1703"
+    },
+    {
       "id": "NHLNetwork.us@SD",
       "name": "NHL Network (1080p)",
       "group": "Sports",
@@ -7239,6 +7599,15 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8",
       "number": "1708"
+    },
+    {
+      "id": "Nickelodeon.us@East",
+      "name": "Nickelodeon (United States) (1080p) [Not 24/7]",
+      "group": "Kids",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
+      "number": "1709"
     },
     {
       "id": "Nickelodeonenespanol.us@SD",
@@ -7680,6 +8049,15 @@
       "referrer": "",
       "url": "https://livestream.telvue.com/pacificaca2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
       "number": "1767"
+    },
+    {
+      "id": "PCTChannel27.us@SD",
+      "name": "PCT Channel 27 (720p)",
+      "group": "General",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+      "number": "1768"
     },
     {
       "id": "PCTV26.us@SD",
@@ -8844,11 +9222,11 @@
     },
     {
       "id": "SYFY.us@East",
-      "name": "SYFY (720p)",
+      "name": "SYFY (1080p)",
       "group": "Movies;Series",
       "user_agent": "",
       "referrer": "",
-      "url": "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8",
       "number": "1924"
     },
     {
@@ -9021,6 +9399,15 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-5cf96cc422df39f1a338d165.m3u8",
       "number": "1953"
+    },
+    {
+      "id": "TemeculaTV.us@SD",
+      "name": "Temecula TV (1080p)",
+      "group": "Undefined",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8",
+      "number": "1955"
     },
     {
       "id": "Tempe11.us@SD",
@@ -9473,6 +9860,15 @@
       "number": "2010"
     },
     {
+      "id": "ToonGoggles.us@SD",
+      "name": "ToonGoggles (720p)",
+      "group": "Kids",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37",
+      "number": "2011"
+    },
+    {
       "id": "Tosh0.us@SD",
       "name": "Tosh.0",
       "group": "Series",
@@ -9543,6 +9939,15 @@
       "referrer": "",
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8",
       "number": "2021"
+    },
+    {
+      "id": "TSTV.us@SD",
+      "name": "TSTV (720p)",
+      "group": "Undefined",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://reflector.watchtstv.com/hls/livestream.m3u8",
+      "number": "2022"
     },
     {
       "id": "TUDN.us@SD",
@@ -10391,6 +10796,15 @@
       "number": "2142"
     },
     {
+      "id": "WVCULP.us@SD",
+      "name": "WVCU-LP (1080p)",
+      "group": "Music",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8",
+      "number": "2144"
+    },
+    {
       "id": "WVVHCD181.us@HD",
       "name": "WVVH-CD 18.1 (720p)",
       "group": "Undefined",
@@ -10551,6 +10965,24 @@
       "referrer": "",
       "url": "https://hls.botflix.tv/tv/index.m3u8",
       "number": "2179"
+    },
+    {
+      "id": "FX.us@East",
+      "name": "FX (United States) (720p)",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.27:8080/USA_FX/index.m3u8",
+      "number": "2181"
+    },
+    {
+      "id": "FoxSports2.us@HD",
+      "name": "Fox Sports 2 (1080p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8",
+      "number": "2182"
     },
     {
       "id": "FairgroundAICreatorTV.us@SD",
@@ -10722,6 +11154,15 @@
       "referrer": "",
       "url": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8",
       "number": "2207"
+    },
+    {
+      "id": "FoxNewsInternational.us@SD",
+      "name": "Fox News International (1080p)",
+      "group": "News",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://138.59.177.78:9999/play/a0fx/index.m3u8",
+      "number": "2210"
     },
     {
       "id": "WOXTV.us@SD",
@@ -11354,6 +11795,15 @@
       "number": "2284"
     },
     {
+      "id": "FMHMovies.us@SD",
+      "name": "FMH Movies (1080p)",
+      "group": "Movies",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://45.186.254.75:8000/play/a07j/index.m3u8",
+      "number": "2285"
+    },
+    {
       "id": "RetrovisionTV.do@HD",
       "name": "Retro vision TV (720p) [Not 24/7]",
       "group": "General",
@@ -11370,6 +11820,15 @@
       "referrer": "",
       "url": "https://live.gideo.video/americateve2/master.m3u8",
       "number": "2287"
+    },
+    {
+      "id": "Freeform.us@East",
+      "name": "Freeform (480p)",
+      "group": "Family",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8",
+      "number": "2288"
     },
     {
       "id": "ABC.us@KTRKTV",
@@ -11678,6 +12137,15 @@
       "number": "2323"
     },
     {
+      "id": "FXX.us@East",
+      "name": "FXX (720p)",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.27:8080/USA_FXX/index.m3u8",
+      "number": "2325"
+    },
+    {
       "id": "HorizonsWild.us@SD",
       "name": "Horizons Wild (1080p)",
       "group": "Documentary",
@@ -11721,6 +12189,168 @@
       "referrer": "",
       "url": "https://edge.enhdtv.com/unciontv/index.m3u8",
       "number": "2332"
+    },
+    {
+      "id": "NationalGeographicWild.us@East",
+      "name": "National Geographic Wild (United States) (1080p)",
+      "group": "Documentary",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8",
+      "number": "2333"
+    },
+    {
+      "id": "PBS.us@KCET",
+      "name": "PBS KCET",
+      "group": "Education",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8",
+      "number": "2334"
+    },
+    {
+      "id": "WorldChannel.us@KOCETV",
+      "name": "World Channel KOCE-TV",
+      "group": "Education",
+      "user_agent": "",
+      "referrer": "",
+      "url": "https://world.lls.pbs.org/index_720p.m3u8",
+      "number": "2335"
+    },
+    {
+      "id": "DiscoveryScience.us@SD",
+      "name": "Discovery Science (United States) (1080p)",
+      "group": "Science",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8",
+      "number": "2336"
+    },
+    {
+      "id": "ESPNDeportes.us@SD",
+      "name": "ESPN Deportes (1080p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://168.228.194.242:48002/play/a0of/index.m3u8",
+      "number": "2337"
+    },
+    {
+      "id": "BET.us@East",
+      "name": "BET (United States) (720p)",
+      "group": "Entertainment",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8",
+      "number": "2338"
+    },
+    {
+      "id": "HBOComedy.us@East",
+      "name": "HBO Comedy (1080p)",
+      "group": "Comedy",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8",
+      "number": "2339"
+    },
+    {
+      "id": "NESN.us@SD",
+      "name": "NESN (1080p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.106:8080/USA_NESN/index.m3u8",
+      "number": "2340"
+    },
+    {
+      "id": "OxygenTrueCrime.us@East",
+      "name": "Oxygen True Crime (720p)",
+      "group": "Documentary",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8",
+      "number": "2341"
+    },
+    {
+      "id": "Showtime2.us@East",
+      "name": "Showtime 2 (480p)",
+      "group": "Movies;Series",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8",
+      "number": "2343"
+    },
+    {
+      "id": "ShowtimeShowcase.us@East",
+      "name": "Showtime Showcase (480p)",
+      "group": "Movies",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8",
+      "number": "2344"
+    },
+    {
+      "id": "Starz.us@East",
+      "name": "Starz (720p)",
+      "group": "Movies",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://23.237.104.27:8080/USA_STARZ/index.m3u8",
+      "number": "2345"
+    },
+    {
+      "id": "StarzEdge.us@East",
+      "name": "Starz Edge (480p)",
+      "group": "Movies",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8",
+      "number": "2346"
+    },
+    {
+      "id": "StarzEncore.us@East",
+      "name": "Starz Encore (1080p)",
+      "group": "Movies",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8",
+      "number": "2347"
+    },
+    {
+      "id": "SundanceTV.us@East",
+      "name": "Sundance TV (1080p) [Not 24/7]",
+      "group": "Movies",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8",
+      "number": "2348"
+    },
+    {
+      "id": "TLC.us@East",
+      "name": "TLC (United States) (1080p)",
+      "group": "Lifestyle",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8",
+      "number": "2349"
+    },
+    {
+      "id": "TheMovieChannel.us@East",
+      "name": "The Movie Channel (720p)",
+      "group": "Movies",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8",
+      "number": "2350"
+    },
+    {
+      "id": "FanDuelTV.us@SD",
+      "name": "FanDuel TV (720p)",
+      "group": "Sports",
+      "user_agent": "",
+      "referrer": "",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8",
+      "number": "2351"
     }
   ]
 }
