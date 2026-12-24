@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T10:27:55.500749+00:00",
+  "generated_at": "2026-12-24T10:24:56.717187+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -7916,15 +7916,6 @@
       "number": "1747"
     },
     {
-      "id": "PBCTVChannel20.us@SD",
-      "name": "PBC TV Channel 20 (720p)",
-      "group": "Legislative",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8",
-      "number": "1748"
-    },
-    {
       "id": "PBRRidePass.us@SD",
       "name": "PBR RidePass (720p)",
       "group": "Sports",
@@ -9354,15 +9345,6 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8",
       "number": "1944"
-    },
-    {
-      "id": "Telemundo.us@EastHD",
-      "name": "Telemundo East HD (1080p)",
-      "group": "General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8",
-      "number": "1948"
     },
     {
       "id": "Telemundo.us@KNSD",
@@ -12072,15 +12054,6 @@
       "referrer": "",
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
       "number": "2316"
-    },
-    {
-      "id": "FreeStuff.us@SD",
-      "name": "Free Stuff (576p) [Not 24/7]",
-      "group": "Animation",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://31u.duckdns.org/hls/stream.m3u8",
-      "number": "2317"
     },
     {
       "id": "BotflixKids.us@HD",
