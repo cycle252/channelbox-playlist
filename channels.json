@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T10:24:56.717187+00:00",
+  "generated_at": "2026-12-25T10:27:18.665933+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "id": "Fox.us@WHBQTV",
-      "name": "Fox WHBQ-TV (1080p)",
+      "name": "Fox (United States) WHBQ-TV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -2237,15 +2237,6 @@
       "number": "360"
     },
     {
-      "id": "TODAYAllDay.us@SD",
-      "name": "TODAY All Day (1080p)",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://d37kx062o4ii0p.cloudfront.net/master.m3u8",
-      "number": "361"
-    },
-    {
       "id": "TopStoriesbyNewsy.us@SD",
       "name": "Top Stories by Newsy (720p)",
       "group": "News",
@@ -2301,7 +2292,7 @@
     },
     {
       "id": "Fox.us@WJBK",
-      "name": "Fox WJBK (1080p)",
+      "name": "Fox (United States) WJBK (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -2400,11 +2391,11 @@
     },
     {
       "id": "GameShowNetwork.us@East",
-      "name": "Game Show Network (720p) [Not 24/7]",
+      "name": "Game Show Network (1080p)",
       "group": "Entertainment",
       "user_agent": "",
       "referrer": "",
-      "url": "https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/game_show_network/index.m3u8",
       "number": "411"
     },
     {
@@ -3263,15 +3254,6 @@
       "number": "1106"
     },
     {
-      "id": "ATXN1.us@SD",
-      "name": "ATXN1 (1080p)",
-      "group": "Legislative",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8",
-      "number": "1107"
-    },
-    {
       "id": "ATXN2.us@SD",
       "name": "ATXN2 (1080p)",
       "group": "General;Legislative",
@@ -3279,15 +3261,6 @@
       "referrer": "",
       "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8",
       "number": "1108"
-    },
-    {
-      "id": "ATXN3.us@SD",
-      "name": "ATXN3 (1080p)",
-      "group": "Culture;General",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8",
-      "number": "1109"
     },
     {
       "id": "AutenticHistory.de@SD",
@@ -4118,15 +4091,6 @@
       "number": "1215"
     },
     {
-      "id": "CBSSportsHQ.us@SD",
-      "name": "CBS Sports HQ (720p)",
-      "group": "Sports",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8",
-      "number": "1216"
-    },
-    {
       "id": "CCTV.us@SD",
       "name": "CC-TV (720p)",
       "group": "Undefined",
@@ -4179,15 +4143,6 @@
       "referrer": "",
       "url": "https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/cityftmyers/G2083_002/playlist.m3u8",
       "number": "1222"
-    },
-    {
-      "id": "CGTV.us@SD",
-      "name": "CGTV (720p)",
-      "group": "Legislative",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://champaign-cablecast.cablecast.tv/live/stream-2/live.m3u8",
-      "number": "1223"
     },
     {
       "id": "Channel10.us@SD",
@@ -5505,7 +5460,7 @@
     },
     {
       "id": "Fox.us@East",
-      "name": "Fox (1080p)",
+      "name": "Fox (United States) (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5514,7 +5469,7 @@
     },
     {
       "id": "Fox.us@KBSI",
-      "name": "Fox KBSI (720p) [Not 24/7]",
+      "name": "Fox (United States) KBSI (720p) [Not 24/7]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5523,7 +5478,7 @@
     },
     {
       "id": "Fox.us@KCPQ",
-      "name": "Fox KCPQ (1080p)",
+      "name": "Fox (United States) KCPQ (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5532,7 +5487,7 @@
     },
     {
       "id": "Fox.us@KDFW",
-      "name": "Fox KDFW (1080p)",
+      "name": "Fox (United States) KDFW (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5541,7 +5496,7 @@
     },
     {
       "id": "Fox.us@KRIV",
-      "name": "Fox KRIV (1080p)",
+      "name": "Fox (United States) KRIV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5550,7 +5505,7 @@
     },
     {
       "id": "Fox.us@KSAZTV",
-      "name": "Fox KSAZ-TV (1080p)",
+      "name": "Fox (United States) KSAZ-TV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5559,7 +5514,7 @@
     },
     {
       "id": "Fox.us@KTBC",
-      "name": "Fox KTBC (1080p)",
+      "name": "Fox (United States) KTBC (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5568,7 +5523,7 @@
     },
     {
       "id": "Fox.us@KTTV",
-      "name": "Fox KTTV (1080p)",
+      "name": "Fox (United States) KTTV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5577,7 +5532,7 @@
     },
     {
       "id": "Fox.us@WFTXTV",
-      "name": "Fox WFTX-TV (720p)",
+      "name": "Fox (United States) WFTX-TV (720p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5586,7 +5541,7 @@
     },
     {
       "id": "Fox.us@WFXT",
-      "name": "Fox WFXT (1080p) [Geo-blocked]",
+      "name": "Fox (United States) WFXT (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5595,7 +5550,7 @@
     },
     {
       "id": "Fox.us@WITI",
-      "name": "Fox WITI (1080p)",
+      "name": "Fox (United States) WITI (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5604,7 +5559,7 @@
     },
     {
       "id": "Fox.us@WNYW",
-      "name": "Fox WNYW (1080p)",
+      "name": "Fox (United States) WNYW (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5613,7 +5568,7 @@
     },
     {
       "id": "Fox.us@WTTG",
-      "name": "Fox WTTG (1080p)",
+      "name": "Fox (United States) WTTG (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5622,7 +5577,7 @@
     },
     {
       "id": "Fox.us@WTVT",
-      "name": "Fox WTVT (1080p)",
+      "name": "Fox (United States) WTVT (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5631,7 +5586,7 @@
     },
     {
       "id": "Fox.us@WTXFTV",
-      "name": "Fox WTXF-TV (1080p)",
+      "name": "Fox (United States) WTXF-TV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -5640,7 +5595,7 @@
     },
     {
       "id": "Fox.us@WXXVTV",
-      "name": "Fox WXXV-TV (720p)",
+      "name": "Fox (United States) WXXV-TV (720p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -6087,15 +6042,6 @@
       "referrer": "",
       "url": "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8",
       "number": "1476"
-    },
-    {
-      "id": "HmongTVNetwork.us@SD",
-      "name": "Hmong TV Network (720p)",
-      "group": "Culture",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://livefta.malimarcdn.com/ftaedge00/cvabroadcasting.stream/playlist.m3u8",
-      "number": "1477"
     },
     {
       "id": "HollyWire.us@SD",
@@ -6672,15 +6618,6 @@
       "referrer": "",
       "url": "https://livestream.telvue.com/leominster1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
       "number": "1563"
-    },
-    {
-      "id": "LexTV.us@SD",
-      "name": "Lex TV (720p)",
-      "group": "Legislative",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8",
-      "number": "1564"
     },
     {
       "id": "LGTV.us@SD",
@@ -7538,15 +7475,6 @@
       "number": "1701"
     },
     {
-      "id": "NFLChannel.us@SD",
-      "name": "NFL Channel (720p)",
-      "group": "Sports",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8",
-      "number": "1702"
-    },
-    {
       "id": "NFLNetwork.us@SD",
       "name": "NFL Network (1080p)",
       "group": "Sports",
@@ -7561,7 +7489,7 @@
       "group": "Sports",
       "user_agent": "",
       "referrer": "",
-      "url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8",
       "number": "1704"
     },
     {
@@ -9680,15 +9608,6 @@
       "number": "1991"
     },
     {
-      "id": "TheWalkingDeadenEspanol.us@SD",
-      "name": "The Walking Dead en Espanol (720p)",
-      "group": "Undefined",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8",
-      "number": "1992"
-    },
-    {
       "id": "TheWalkingDeadUniverse.us@SD",
       "name": "The Walking Dead Universe (1080p)",
       "group": "Series",
@@ -9906,11 +9825,11 @@
     },
     {
       "id": "truTV.us@East",
-      "name": "truTV (720p) [Geo-blocked]",
+      "name": "truTV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
-      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tru_tv_hd/index.m3u8",
       "number": "2020"
     },
     {
@@ -11436,7 +11355,7 @@
     },
     {
       "id": "Fox.us@KMSPTV",
-      "name": "Fox KMSP-TV (1080p) [Geo-blocked]",
+      "name": "Fox (United States) KMSP-TV (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11445,7 +11364,7 @@
     },
     {
       "id": "Fox.us@KSTU",
-      "name": "Fox KSTU (1080p)",
+      "name": "Fox (United States) KSTU (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11454,7 +11373,7 @@
     },
     {
       "id": "Fox.us@KVVUTV",
-      "name": "Fox KVVU-TV (1080p) [Geo-blocked]",
+      "name": "Fox (United States) KVVU-TV (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11463,7 +11382,7 @@
     },
     {
       "id": "Fox.us@WAGATV",
-      "name": "Fox WAGA-TV (1080p)",
+      "name": "Fox (United States) WAGA-TV (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11472,7 +11391,7 @@
     },
     {
       "id": "Fox.us@WALATV",
-      "name": "Fox WALA-TV (1080p) [Geo-blocked]",
+      "name": "Fox (United States) WALA-TV (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11481,7 +11400,7 @@
     },
     {
       "id": "Fox.us@WBRC",
-      "name": "Fox WBRC (1080p) [Geo-blocked]",
+      "name": "Fox (United States) WBRC (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11490,7 +11409,7 @@
     },
     {
       "id": "Fox.us@WHNS",
-      "name": "Fox WHNS (1080p) [Geo-blocked]",
+      "name": "Fox (United States) WHNS (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11499,7 +11418,7 @@
     },
     {
       "id": "Fox.us@WVUEDT",
-      "name": "Fox WVUE-DT (1080p) [Geo-blocked]",
+      "name": "Fox (United States) WVUE-DT (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11508,7 +11427,7 @@
     },
     {
       "id": "Fox.us@WXIXTV",
-      "name": "Fox WXIX-TV (1080p) [Geo-blocked]",
+      "name": "Fox (United States) WXIX-TV (1080p) [Geo-blocked]",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11517,7 +11436,7 @@
     },
     {
       "id": "Fox.us@WXMI",
-      "name": "Fox WXMI (1080p)",
+      "name": "Fox (United States) WXMI (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11589,11 +11508,11 @@
     },
     {
       "id": "LocalNow.us@SD",
-      "name": "Local Now (720p) [Geo-blocked]",
+      "name": "Local Now",
       "group": "News",
       "user_agent": "",
       "referrer": "",
-      "url": "https://localnow-vizio.amagi.tv/playlist.m3u8",
+      "url": "https://3d09ae6be3ae489c9c7886da2331f0a5.mediatailor.us-east-1.amazonaws.com/v1/manifest/385c85a93929f94966d0fb186fc33b431e6f1eb9/DIST_LocalNow_SelectTV/4a923a6e-b992-41f0-9dd0-aa780f95d0c3/0.m3u8",
       "number": "2263"
     },
     {
@@ -11823,7 +11742,7 @@
     },
     {
       "id": "Fox.us@WDRB",
-      "name": "Fox WDRB (1080p)",
+      "name": "Fox (United States) WDRB (1080p)",
       "group": "General",
       "user_agent": "",
       "referrer": "",
@@ -11874,15 +11793,6 @@
       "referrer": "",
       "url": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8",
       "number": "2295"
-    },
-    {
-      "id": "ToonTime.us@SD",
-      "name": "Toon Time (576p)",
-      "group": "Animation",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8",
-      "number": "2297"
     },
     {
       "id": "RAVEspanol.us@SD",
