@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T10:20:49.715628+00:00",
+  "generated_at": "2026-12-29T10:21:22.405867+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -5162,15 +5162,6 @@
       "number": "1359"
     },
     {
-      "id": "ESPNU.us@SD",
-      "name": "ESPNU (720p)",
-      "group": "Sports",
-      "user_agent": "",
-      "referrer": "",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8",
-      "number": "1361"
-    },
-    {
       "id": "ESPNU.us@HD",
       "name": "ESPNU HD (720p)",
       "group": "Sports",
@@ -7197,11 +7188,11 @@
     },
     {
       "id": "NationalGeographic.us@East",
-      "name": "National Geographic (United States) (720p)",
+      "name": "National Geographic (United States) (1080p)",
       "group": "Documentary",
       "user_agent": "",
       "referrer": "",
-      "url": "http://212.5.144.156:8080/natgeo/index.m3u8",
+      "url": "http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8",
       "number": "1661"
     },
     {
@@ -10265,15 +10256,6 @@
       "number": "2100"
     },
     {
-      "id": "VICETV.us@SD",
-      "name": "VICE TV (1080p)",
-      "group": "Documentary",
-      "user_agent": "",
-      "referrer": "",
-      "url": "http://23.237.104.106:8080/USA_VICETV/index.m3u8",
-      "number": "2101"
-    },
-    {
       "id": "VidaMejorTV.us@SD",
       "name": "Vida Mejor TV (480p)",
       "group": "Religious",
@@ -11994,7 +11976,7 @@
     },
     {
       "id": "WorldChannel.us@KOCETV",
-      "name": "World Channel KOCE-TV",
+      "name": "World Channel KOCE-TV (720p)",
       "group": "Education",
       "user_agent": "",
       "referrer": "",
@@ -12003,7 +11985,7 @@
     },
     {
       "id": "DiscoveryScience.us@SD",
-      "name": "Discovery Science (1080p)",
+      "name": "Discovery Science (United States) (1080p)",
       "group": "Science",
       "user_agent": "",
       "referrer": "",
