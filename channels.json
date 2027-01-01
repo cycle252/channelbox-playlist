@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T10:24:26.618452+00:00",
+  "generated_at": "2027-01-01T10:25:04.530012+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
   "channels": [
     {
@@ -1103,15 +1103,6 @@
       "number": "176"
     },
     {
-      "id": "Fuse.us@East",
-      "name": "Fuse (1080p)",
-      "group": "Entertainment",
-      "user_agent": "",
-      "referrer": "",
-      "url": "http://23.237.104.106:8080/USA_FUSE/index.m3u8",
-      "number": "180"
-    },
-    {
       "id": "GalxyTV.us@SD",
       "name": "Galxy TV (720p)",
       "group": "Entertainment",
@@ -1794,15 +1785,6 @@
       "referrer": "",
       "url": "https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8",
       "number": "295"
-    },
-    {
-      "id": "BlazeLive.us@SD",
-      "name": "Blaze Live (720p)",
-      "group": "News",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8",
-      "number": "296"
     },
     {
       "id": "CBSNews247.us@SD",
@@ -2966,15 +2948,6 @@
       "number": "1093"
     },
     {
-      "id": "AnimalPlanet.us@East",
-      "name": "Animal Planet (United States) (720p)",
-      "group": "Documentary",
-      "user_agent": "",
-      "referrer": "",
-      "url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8",
-      "number": "1094"
-    },
-    {
       "id": "AntiquesRoadTrip.us@SD",
       "name": "Antiques Road Trip (1080p)",
       "group": "Lifestyle",
@@ -3443,15 +3416,6 @@
       "number": "1159"
     },
     {
-      "id": "BlackInkCrew.us@SD",
-      "name": "Black Ink Crew",
-      "group": "Series",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-5d51e2bceca5b4b2c0e06c50.m3u8",
-      "number": "1160"
-    },
-    {
       "id": "BloombergOriginals.us@US",
       "name": "Bloomberg Originals (1080p)",
       "group": "Business;Documentary",
@@ -3497,15 +3461,6 @@
       "number": "1165"
     },
     {
-      "id": "BlueBloods.us@SD",
-      "name": "Blue Bloods",
-      "group": "Series",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-61b3b8c645b45d0007a9bb8d.m3u8",
-      "number": "1166"
-    },
-    {
       "id": "BMCHDTV.us@SD",
       "name": "BMC-HD TV (720p)",
       "group": "General",
@@ -3522,15 +3477,6 @@
       "referrer": "",
       "url": "https://bonappetit-samsung.amagi.tv/playlist.m3u8",
       "number": "1168"
-    },
-    {
-      "id": "Bonanza.us@SD",
-      "name": "Bonanza",
-      "group": "Movies;Series",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8",
-      "number": "1169"
     },
     {
       "id": "Boomerang.us@SD",
@@ -4467,15 +4413,6 @@
       "referrer": "",
       "url": "https://jmp2.uk/plu-5efbd29e4aa26700076c0d06.m3u8",
       "number": "1293"
-    },
-    {
-      "id": "CSIenespanol.us@SD",
-      "name": "CSI en espanol",
-      "group": "Undefined",
-      "user_agent": "",
-      "referrer": "",
-      "url": "https://jmp2.uk/plu-604928d54a4f730007ff76bc.m3u8",
-      "number": "1294"
     },
     {
       "id": "CSIMiami.us@SD",
@@ -8715,15 +8652,6 @@
       "referrer": "",
       "url": "https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8",
       "number": "1923"
-    },
-    {
-      "id": "SYFY.us@East",
-      "name": "SYFY (720p)",
-      "group": "Movies;Series",
-      "user_agent": "",
-      "referrer": "",
-      "url": "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
-      "number": "1924"
     },
     {
       "id": "TAPTVChannel23.us@SD",
